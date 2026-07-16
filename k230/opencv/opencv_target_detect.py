@@ -1316,6 +1316,28 @@ class _StreamHandler(BaseHTTPRequestHandler):
         if path == "/stream.mjpg":
             self._serve_mjpeg("annotated")
             return
+        # Static files (vision-console frontend).
+        static_dir = getattr(self.streamer, "static_dir", None)
+        if static_dir and path.startswith("/static/"):
+            rel = path[len("/static/"):]
+            safe = Path(static_dir) / rel
+            if safe.is_file() and safe.resolve().is_relative_to(Path(static_dir).resolve()):
+                content_type = {
+                    ".html": "text/html; charset=utf-8",
+                    ".css": "text/css; charset=utf-8",
+                    ".js": "application/javascript; charset=utf-8",
+                    ".json": "application/json",
+                    ".png": "image/png",
+                    ".jpg": "image/jpeg",
+                    ".svg": "image/svg+xml",
+                }.get(safe.suffix.lower(), "application/octet-stream")
+                body = safe.read_bytes()
+                self.send_response(200)
+                self.send_header("Content-Type", content_type)
+                self.send_header("Content-Length", str(len(body)))
+                self.end_headers()
+                self.wfile.write(body)
+                return
         self.send_error(404)
 
 
@@ -1336,10 +1358,12 @@ class FrameStreamer:
         port: int = 8081,
         jpeg_quality: int = 70,
         preview_width: int = 480,
+        static_dir: Optional[str] = None,
     ):
         self.port = int(port)
         self.jpeg_quality = int(np.clip(jpeg_quality, 30, 95))
         self.preview_width = max(0, int(preview_width))
+        self.static_dir = static_dir
         # INTER_AREA is unusually slow in the board's RISC-V OpenCV build
         # (measured below 640x480 native JPEG throughput).  Linear scaling is
         # over 3x faster there while remaining clear enough for diagnostics.
@@ -1538,6 +1562,10 @@ class FrameStreamer:
             self._condition.wait_for(lambda: self._version > version, timeout=1.0)
 
     def html(self) -> str:
+        if self.static_dir:
+            index = Path(self.static_dir) / "index.html"
+            if index.is_file():
+                return index.read_text(encoding="utf-8")
         return """<!doctype html><meta charset='utf-8'><title>K230 target</title>
 <style>body{background:#111;color:#ddd;font:14px sans-serif;margin:16px}img{max-width:95vw;max-height:85vh;border:1px solid #555}pre{white-space:pre-wrap}</style>
 <h3>K230 OpenCV target detector</h3><img src='/stream.mjpg'><pre id='stats'>waiting...</pre>
@@ -1616,6 +1644,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     parser.add_argument("--full-scan-every", type=int, default=12, help="force periodic full-frame reacquisition")
     parser.add_argument("--roi-padding", type=float, default=0.35, help="padding around the last valid frame")
     parser.add_argument("--port", type=int, default=8081)
+    parser.add_argument("--static-dir", type=Path, default=None, help="vision-console frontend directory")
     parser.add_argument(
         "--preview-width",
         type=int,
@@ -1625,6 +1654,26 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     parser.add_argument("--no-window", action="store_true")
     parser.add_argument("--jsonl", action="store_true")
     parser.add_argument("--max-frames", type=int, default=0)
+    parser.add_argument(
+        "--yolo-model",
+        type=Path,
+        default=None,
+        help="path to YOLO11n .kmodel for hybrid detection (YOLO + OpenCV refinement)",
+    )
+    parser.add_argument("--yolo-conf", type=float, default=0.10, help="YOLO confidence threshold")
+    parser.add_argument("--yolo-iou", type=float, default=0.5, help="YOLO NMS IoU threshold")
+    parser.add_argument(
+        "--yolo-fallback-opencv",
+        action="store_true",
+        default=True,
+        help="fall back to full-frame OpenCV when YOLO finds nothing (default: True)",
+    )
+    parser.add_argument(
+        "--no-yolo-fallback-opencv",
+        dest="yolo_fallback_opencv",
+        action="store_false",
+        help="disable OpenCV fallback — return nothing when YOLO misses",
+    )
     parser.add_argument("--pan-duty-path", type=Path)
     parser.add_argument("--tilt-duty-path", type=Path)
     parser.add_argument("--pan-center-ns", type=int, default=1_500_000)
@@ -1644,7 +1693,20 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         )
     if not cap.isOpened():
         raise SystemExit(f"cannot open camera/source: {args.source}")
-    detector = OpenCVTargetDetector(DetectorConfig(detect_size=args.detect_size))
+    opencv_detector = OpenCVTargetDetector(DetectorConfig(detect_size=args.detect_size))
+    if args.yolo_model:
+        from yolo_opencv_detect import YOLOCVHybridDetector
+
+        detector = YOLOCVHybridDetector(
+            kmodel_path=str(args.yolo_model),
+            opencv_detector=opencv_detector,
+            conf_threshold=args.yolo_conf,
+            iou_threshold=args.yolo_iou,
+            fallback_to_opencv_full=args.yolo_fallback_opencv,
+        )
+        print(f"YOLO+OpenCV hybrid detector: kmodel={args.yolo_model}")
+    else:
+        detector = opencv_detector
     tracker = TargetTracker()
     streamer = FrameStreamer(args.port, preview_width=args.preview_width)
     streamer.start()
