@@ -1,0 +1,4693 @@
+{
+  "schema_version": 2,
+  "source_dir": "D:\\work\\MATCH\\control-car\\k230\\opencv\\靶子图片",
+  "output_root": "D:\\work\\MATCH\\control-car\\vision-yolo\\data\\local_target_v2",
+  "classes": {
+    "0": "target_paper",
+    "1": "target_center"
+  },
+  "physical_spec_mm": {
+    "paper": [
+      210.0,
+      297.0
+    ],
+    "black_border_width": 20.0,
+    "outer_red_diameter": 200.0,
+    "red_diameter_step": 40.0,
+    "innermost_red_diameter": 40.0
+  },
+  "seed": 3507,
+  "augmentations_per_train": 5,
+  "inventory": [
+    {
+      "sha256": "5ffed220400c26652bdbf7c68eb2d6e394496ab29f111cb37387e42539635e9c",
+      "primary_name": "IMG_20260714_222608.jpg",
+      "duplicate_names": [
+        "附件_01.jpg"
+      ],
+      "all_names": [
+        "IMG_20260714_222608.jpg",
+        "附件_01.jpg"
+      ],
+      "width": 3072,
+      "height": 4096,
+      "excluded_reason": null
+    },
+    {
+      "sha256": "e4c78678625cc1eae62e308dd14578db5bf1c3bca40b4f7196b1a63350b90a69",
+      "primary_name": "IMG_20260715_193403.jpg",
+      "duplicate_names": [],
+      "all_names": [
+        "IMG_20260715_193403.jpg"
+      ],
+      "width": 3072,
+      "height": 4096,
+      "excluded_reason": null
+    },
+    {
+      "sha256": "5a6ee6f14be493c9a69597e73dc11dd40f21495847e741cfd54212d0555dd965",
+      "primary_name": "IMG_20260715_193407.jpg",
+      "duplicate_names": [],
+      "all_names": [
+        "IMG_20260715_193407.jpg"
+      ],
+      "width": 3072,
+      "height": 4096,
+      "excluded_reason": null
+    },
+    {
+      "sha256": "32e0af5f18f48c5d8afea1e952f70b0e1f6802f1e671192a7c2aa986773e236e",
+      "primary_name": "IMG_20260715_193410.jpg",
+      "duplicate_names": [],
+      "all_names": [
+        "IMG_20260715_193410.jpg"
+      ],
+      "width": 3072,
+      "height": 4096,
+      "excluded_reason": null
+    },
+    {
+      "sha256": "7b2b1eea37d44906b2c64a11451406e68fa51ed83fcfe130634850a1e0a5a957",
+      "primary_name": "IMG_20260715_193414.jpg",
+      "duplicate_names": [],
+      "all_names": [
+        "IMG_20260715_193414.jpg"
+      ],
+      "width": 3072,
+      "height": 4096,
+      "excluded_reason": null
+    },
+    {
+      "sha256": "0fa857d0bb659738e97a48ec9696807f5d59771061ddee26c207dc0ef72efcb6",
+      "primary_name": "IMG_20260715_193416.jpg",
+      "duplicate_names": [],
+      "all_names": [
+        "IMG_20260715_193416.jpg"
+      ],
+      "width": 3072,
+      "height": 4096,
+      "excluded_reason": null
+    },
+    {
+      "sha256": "72c322a6ffaf042f349cd1e8a8b78c3e5125fecfd83bc74b5fcba23dd2b96cb7",
+      "primary_name": "IMG_20260715_193419.jpg",
+      "duplicate_names": [],
+      "all_names": [
+        "IMG_20260715_193419.jpg"
+      ],
+      "width": 3072,
+      "height": 4096,
+      "excluded_reason": null
+    },
+    {
+      "sha256": "07e06e7cd655f42215102e15a99a6ab591a24753a0967c3bdc7b5bcb05b36d23",
+      "primary_name": "IMG_20260715_193436.jpg",
+      "duplicate_names": [],
+      "all_names": [
+        "IMG_20260715_193436.jpg"
+      ],
+      "width": 3072,
+      "height": 4096,
+      "excluded_reason": null
+    },
+    {
+      "sha256": "5b9513f6f62bc228a9d7638eb3474489562a8757b090a137022b622d055a5006",
+      "primary_name": "IMG_20260715_193438.jpg",
+      "duplicate_names": [],
+      "all_names": [
+        "IMG_20260715_193438.jpg"
+      ],
+      "width": 3072,
+      "height": 4096,
+      "excluded_reason": null
+    },
+    {
+      "sha256": "8fffbe5cd048a738b0464b76e8100649a0ffe133022c9e3be18f60a5aa25a65b",
+      "primary_name": "IMG_20260715_193444.jpg",
+      "duplicate_names": [],
+      "all_names": [
+        "IMG_20260715_193444.jpg"
+      ],
+      "width": 3072,
+      "height": 4096,
+      "excluded_reason": null
+    },
+    {
+      "sha256": "c29a0d099515daa098205e007099b1521a2791c72e3f345354beecaee424b8e6",
+      "primary_name": "IMG_20260715_202354.jpg",
+      "duplicate_names": [],
+      "all_names": [
+        "IMG_20260715_202354.jpg"
+      ],
+      "width": 3072,
+      "height": 4096,
+      "excluded_reason": null
+    },
+    {
+      "sha256": "666b65f28cf63d72b6ef290cef5ec6843991be0aa882030a7b3eebb3e0a58176",
+      "primary_name": "IMG_20260715_202408.jpg",
+      "duplicate_names": [],
+      "all_names": [
+        "IMG_20260715_202408.jpg"
+      ],
+      "width": 4096,
+      "height": 3072,
+      "excluded_reason": null
+    },
+    {
+      "sha256": "f6c506f1f910a2c3aed42e71caffb26d135f606a97f85eb4b201ab30db480570",
+      "primary_name": "IMG_20260715_202412.jpg",
+      "duplicate_names": [],
+      "all_names": [
+        "IMG_20260715_202412.jpg"
+      ],
+      "width": 3072,
+      "height": 4096,
+      "excluded_reason": null
+    },
+    {
+      "sha256": "012cf4be2111777fe0bbf85ee4f46dd123779e498e2a979d584d24b40a785f14",
+      "primary_name": "IMG_20260715_202423.jpg",
+      "duplicate_names": [],
+      "all_names": [
+        "IMG_20260715_202423.jpg"
+      ],
+      "width": 3072,
+      "height": 4096,
+      "excluded_reason": null
+    },
+    {
+      "sha256": "9cc3dcff6d04ccb0043fdd83e7422e4f76d532f69f9429681fc6ac8a7216ee61",
+      "primary_name": "IMG_20260715_202427.jpg",
+      "duplicate_names": [],
+      "all_names": [
+        "IMG_20260715_202427.jpg"
+      ],
+      "width": 3072,
+      "height": 4096,
+      "excluded_reason": null
+    },
+    {
+      "sha256": "3d29defe94dff7c95db1e98a286212565c3e06633536d0187d4b2460e4af82c3",
+      "primary_name": "IMG_20260715_202431.jpg",
+      "duplicate_names": [],
+      "all_names": [
+        "IMG_20260715_202431.jpg"
+      ],
+      "width": 3072,
+      "height": 4096,
+      "excluded_reason": "incomplete_black_frame"
+    },
+    {
+      "sha256": "42ada2d56b579ef34f432da1aa6d4368ff3a95055f1aa6d19ef39cceddae0ef8",
+      "primary_name": "IMG_20260715_202437.jpg",
+      "duplicate_names": [],
+      "all_names": [
+        "IMG_20260715_202437.jpg"
+      ],
+      "width": 3072,
+      "height": 4096,
+      "excluded_reason": null
+    },
+    {
+      "sha256": "71a578f6dd5786e920d92f4afa98ad68faad161c0773cdaae431f191bd8ccd1d",
+      "primary_name": "IMG_20260715_202440.jpg",
+      "duplicate_names": [],
+      "all_names": [
+        "IMG_20260715_202440.jpg"
+      ],
+      "width": 3072,
+      "height": 4096,
+      "excluded_reason": "incomplete_black_frame"
+    },
+    {
+      "sha256": "5d0bdc2735baa0b656948e9100eebbe3e3b478177ca7b41e1095330eaaa1da02",
+      "primary_name": "IMG_20260715_202442.jpg",
+      "duplicate_names": [],
+      "all_names": [
+        "IMG_20260715_202442.jpg"
+      ],
+      "width": 3072,
+      "height": 4096,
+      "excluded_reason": null
+    },
+    {
+      "sha256": "4e958f105789ec941a97d21ded659adb03d5a0b73a2e443ee06e9bf01aa3de33",
+      "primary_name": "IMG_20260715_202444.jpg",
+      "duplicate_names": [],
+      "all_names": [
+        "IMG_20260715_202444.jpg"
+      ],
+      "width": 3072,
+      "height": 4096,
+      "excluded_reason": "incomplete_black_frame"
+    },
+    {
+      "sha256": "23ea9dba905521166a11b56558a45c74a0b1f788f8680297925a983476d1ca85",
+      "primary_name": "IMG_20260715_202446.jpg",
+      "duplicate_names": [],
+      "all_names": [
+        "IMG_20260715_202446.jpg"
+      ],
+      "width": 3072,
+      "height": 4096,
+      "excluded_reason": "incomplete_black_frame"
+    },
+    {
+      "sha256": "fd0f269d7a267b73cf21b0c11b07821bcc24bc1dcd880f9bb4c79b84ed4f632f",
+      "primary_name": "IMG_20260715_202448.jpg",
+      "duplicate_names": [],
+      "all_names": [
+        "IMG_20260715_202448.jpg"
+      ],
+      "width": 3072,
+      "height": 4096,
+      "excluded_reason": "incomplete_black_frame"
+    },
+    {
+      "sha256": "940632c84ba938ce69a623fc2ce4c665265c6c882d42abd640e4de674ca65389",
+      "primary_name": "IMG_20260715_202452.jpg",
+      "duplicate_names": [],
+      "all_names": [
+        "IMG_20260715_202452.jpg"
+      ],
+      "width": 3072,
+      "height": 4096,
+      "excluded_reason": "incomplete_black_frame"
+    },
+    {
+      "sha256": "f3855e307f34ecde38d751a37143d8c71551a9677c5a927294e6d5e677cf338f",
+      "primary_name": "IMG_20260715_202456.jpg",
+      "duplicate_names": [],
+      "all_names": [
+        "IMG_20260715_202456.jpg"
+      ],
+      "width": 3072,
+      "height": 4096,
+      "excluded_reason": null
+    },
+    {
+      "sha256": "19a29d8f35b66df699cf22afc012622d24a8a39dfafd00f8dad20390fd2d89a6",
+      "primary_name": "IMG_20260715_202457.jpg",
+      "duplicate_names": [],
+      "all_names": [
+        "IMG_20260715_202457.jpg"
+      ],
+      "width": 3072,
+      "height": 4096,
+      "excluded_reason": null
+    },
+    {
+      "sha256": "49146190fce8f6e02e2778df43b765dd77fad31d7b71b3324aea0966b3949c36",
+      "primary_name": "IMG_20260715_202501.jpg",
+      "duplicate_names": [],
+      "all_names": [
+        "IMG_20260715_202501.jpg"
+      ],
+      "width": 3072,
+      "height": 4096,
+      "excluded_reason": null
+    },
+    {
+      "sha256": "8d95affe56e2f5425acbbb97cee5563bd125dcd14abcadace220be8fa9e0afdd",
+      "primary_name": "IMG_20260715_202504.jpg",
+      "duplicate_names": [],
+      "all_names": [
+        "IMG_20260715_202504.jpg"
+      ],
+      "width": 3072,
+      "height": 4096,
+      "excluded_reason": null
+    },
+    {
+      "sha256": "3cf73df107770eba5bff4ae2f95b6073cad8e6615f8ad0751625020b94c424b6",
+      "primary_name": "IMG_20260715_202510.jpg",
+      "duplicate_names": [],
+      "all_names": [
+        "IMG_20260715_202510.jpg"
+      ],
+      "width": 3072,
+      "height": 4096,
+      "excluded_reason": null
+    },
+    {
+      "sha256": "5acbe1019b5a904a2ebf01c297ea711098ff4886676cd4964e841ce7f5b98475",
+      "primary_name": "IMG_20260715_210456.jpg",
+      "duplicate_names": [],
+      "all_names": [
+        "IMG_20260715_210456.jpg"
+      ],
+      "width": 4096,
+      "height": 3072,
+      "excluded_reason": null
+    },
+    {
+      "sha256": "e891a27a8a94c25f5f91a3449a18986b32f22a39b2422f773a9825083bc0d3b4",
+      "primary_name": "IMG_20260715_210458.jpg",
+      "duplicate_names": [],
+      "all_names": [
+        "IMG_20260715_210458.jpg"
+      ],
+      "width": 4096,
+      "height": 3072,
+      "excluded_reason": null
+    },
+    {
+      "sha256": "3d781644f62f9fadc842a0dc4709bef0bd1d153207ec7c39694c97a87967903a",
+      "primary_name": "IMG_20260715_210515.jpg",
+      "duplicate_names": [],
+      "all_names": [
+        "IMG_20260715_210515.jpg"
+      ],
+      "width": 3072,
+      "height": 4096,
+      "excluded_reason": null
+    },
+    {
+      "sha256": "8cbcca1a037221c153f4b6abce6c0dcebc69e1967bc245197fec9c25e9d27fc2",
+      "primary_name": "IMG_20260715_210529.jpg",
+      "duplicate_names": [],
+      "all_names": [
+        "IMG_20260715_210529.jpg"
+      ],
+      "width": 4096,
+      "height": 3072,
+      "excluded_reason": null
+    },
+    {
+      "sha256": "7cfcc86a44d849d60bc7cf0c05e8cc1fdb9ddc6e7deeb1d55447b8bc035aff58",
+      "primary_name": "IMG_20260715_210535.jpg",
+      "duplicate_names": [],
+      "all_names": [
+        "IMG_20260715_210535.jpg"
+      ],
+      "width": 3072,
+      "height": 4096,
+      "excluded_reason": null
+    },
+    {
+      "sha256": "372358881f49c00f28d11e7278b6f322bc67aa08f2f4cf908a6e1a788bc90deb",
+      "primary_name": "IMG_20260715_210541.jpg",
+      "duplicate_names": [],
+      "all_names": [
+        "IMG_20260715_210541.jpg"
+      ],
+      "width": 3072,
+      "height": 4096,
+      "excluded_reason": null
+    },
+    {
+      "sha256": "78d78b0909eee5d1ad0fcbb937cf75dc71ebb2e543969250c776c0b1fbbb39e4",
+      "primary_name": "IMG_20260715_210545.jpg",
+      "duplicate_names": [],
+      "all_names": [
+        "IMG_20260715_210545.jpg"
+      ],
+      "width": 3072,
+      "height": 4096,
+      "excluded_reason": null
+    },
+    {
+      "sha256": "e6ba906ef9bf43fd0a4984aa8a300288cd7fa2a1b015a7f911fc5f32da690986",
+      "primary_name": "IMG_20260715_210548.jpg",
+      "duplicate_names": [],
+      "all_names": [
+        "IMG_20260715_210548.jpg"
+      ],
+      "width": 3072,
+      "height": 4096,
+      "excluded_reason": null
+    },
+    {
+      "sha256": "db14ddede7264ed7d4c1fbd36785efdec27bff52720b06dc2b61d7123ed6fdf3",
+      "primary_name": "IMG_20260715_210550.jpg",
+      "duplicate_names": [],
+      "all_names": [
+        "IMG_20260715_210550.jpg"
+      ],
+      "width": 3072,
+      "height": 4096,
+      "excluded_reason": null
+    },
+    {
+      "sha256": "c07c4255060c67bb4c6d06e4c831199c49d81d1fdd14349c7bddcfcba55fce49",
+      "primary_name": "IMG_20260715_210555.jpg",
+      "duplicate_names": [],
+      "all_names": [
+        "IMG_20260715_210555.jpg"
+      ],
+      "width": 3072,
+      "height": 4096,
+      "excluded_reason": null
+    },
+    {
+      "sha256": "3a8362652a3da80a79bf37b06c4457f794d9a6896b74e69f0be60a95af788a4b",
+      "primary_name": "附件_02.png",
+      "duplicate_names": [],
+      "all_names": [
+        "附件_02.png"
+      ],
+      "width": 483,
+      "height": 512,
+      "excluded_reason": "detector_overlay"
+    },
+    {
+      "sha256": "7207b690c34a64dd3d620fb4cd001193df5fe10846625d0f0195b7c3d5d5f012",
+      "primary_name": "附件_03.png",
+      "duplicate_names": [],
+      "all_names": [
+        "附件_03.png"
+      ],
+      "width": 489,
+      "height": 334,
+      "excluded_reason": "detector_overlay"
+    },
+    {
+      "sha256": "215b62ca335888f3f94e1767e12331f8a4f34a90872a66c6b779786fbab6ac31",
+      "primary_name": "附件_04.jpg",
+      "duplicate_names": [],
+      "all_names": [
+        "附件_04.jpg"
+      ],
+      "width": 1080,
+      "height": 1440,
+      "excluded_reason": null
+    },
+    {
+      "sha256": "b6d0aeec2b90bdd206611f6d7c470a5396e1affc87696ff1cc54dcff77cc49dc",
+      "primary_name": "附件_05.jpg",
+      "duplicate_names": [],
+      "all_names": [
+        "附件_05.jpg"
+      ],
+      "width": 1280,
+      "height": 960,
+      "excluded_reason": null
+    },
+    {
+      "sha256": "40cb006415acc5803b7a66d6a1dba4b847d05c519798db2cbcabd7f2cd2a4ec5",
+      "primary_name": "附件_06.jpg",
+      "duplicate_names": [],
+      "all_names": [
+        "附件_06.jpg"
+      ],
+      "width": 1280,
+      "height": 1707,
+      "excluded_reason": null
+    }
+  ],
+  "unique_source_count": 43,
+  "usable_source_count": 35,
+  "split_original_counts": {
+    "train": 24,
+    "val": 5,
+    "test": 6
+  },
+  "samples": [
+    {
+      "image": "images/train/src_01_IMG_20260714_222608.jpg",
+      "label": "labels/train/src_01_IMG_20260714_222608.txt",
+      "split": "train",
+      "kind": "original",
+      "augmentation_seed": null,
+      "source_name": "IMG_20260714_222608.jpg",
+      "source_sha256": "5ffed220400c26652bdbf7c68eb2d6e394496ab29f111cb37387e42539635e9c",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260714_222608.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.5283444404602051,
+          0.42159469723701476,
+          0.5639259974161784,
+          0.4575948119163513
+        ],
+        [
+          1,
+          0.5283444404602051,
+          0.4215947151184082,
+          0.10681463877360026,
+          0.06204357147216797
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_01_IMG_20260714_222608_aug_01.jpg",
+      "label": "labels/train/src_01_IMG_20260714_222608_aug_01.txt",
+      "split": "train",
+      "kind": "aug_01",
+      "augmentation_seed": 4508,
+      "source_name": "IMG_20260714_222608.jpg",
+      "source_sha256": "5ffed220400c26652bdbf7c68eb2d6e394496ab29f111cb37387e42539635e9c",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260714_222608.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.5525058269500732,
+          0.4596607804298401,
+          0.5600993792215984,
+          0.4371538877487183
+        ],
+        [
+          1,
+          0.5498934904734294,
+          0.46174705028533936,
+          0.10396693547566732,
+          0.06025738716125488
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_01_IMG_20260714_222608_aug_02.jpg",
+      "label": "labels/train/src_01_IMG_20260714_222608_aug_02.txt",
+      "split": "train",
+      "kind": "aug_02",
+      "augmentation_seed": 4509,
+      "source_name": "IMG_20260714_222608.jpg",
+      "source_sha256": "5ffed220400c26652bdbf7c68eb2d6e394496ab29f111cb37387e42539635e9c",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260714_222608.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.5153297662734986,
+          0.41546515822410585,
+          0.6043774445851644,
+          0.4830644726753235
+        ],
+        [
+          1,
+          0.510078493754069,
+          0.41650570631027223,
+          0.11042811075846354,
+          0.06857893466949463
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_01_IMG_20260714_222608_aug_03.jpg",
+      "label": "labels/train/src_01_IMG_20260714_222608_aug_03.txt",
+      "split": "train",
+      "kind": "aug_03",
+      "augmentation_seed": 4510,
+      "source_name": "IMG_20260714_222608.jpg",
+      "source_sha256": "5ffed220400c26652bdbf7c68eb2d6e394496ab29f111cb37387e42539635e9c",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260714_222608.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.5304502805074056,
+          0.42725685238838196,
+          0.5697299321492513,
+          0.4635569930076599
+        ],
+        [
+          1,
+          0.5311290740966796,
+          0.4281612873077393,
+          0.10622482299804688,
+          0.06397418975830078
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_01_IMG_20260714_222608_aug_04.jpg",
+      "label": "labels/train/src_01_IMG_20260714_222608_aug_04.txt",
+      "split": "train",
+      "kind": "aug_04",
+      "augmentation_seed": 4511,
+      "source_name": "IMG_20260714_222608.jpg",
+      "source_sha256": "5ffed220400c26652bdbf7c68eb2d6e394496ab29f111cb37387e42539635e9c",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260714_222608.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.516730260848999,
+          0.43500556945800783,
+          0.5453565915425619,
+          0.4540083885192871
+        ],
+        [
+          1,
+          0.5196625550587972,
+          0.43774640560150146,
+          0.10198055903116862,
+          0.06285605430603028
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_01_IMG_20260714_222608_aug_05.jpg",
+      "label": "labels/train/src_01_IMG_20260714_222608_aug_05.txt",
+      "split": "train",
+      "kind": "aug_05",
+      "augmentation_seed": 4512,
+      "source_name": "IMG_20260714_222608.jpg",
+      "source_sha256": "5ffed220400c26652bdbf7c68eb2d6e394496ab29f111cb37387e42539635e9c",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260714_222608.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.5055829048156738,
+          0.4292949318885803,
+          0.6165975570678711,
+          0.4858748197555542
+        ],
+        [
+          1,
+          0.5069447835286458,
+          0.4316717028617859,
+          0.1136498769124349,
+          0.06759903430938721
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_02_IMG_20260715_193403.jpg",
+      "label": "labels/train/src_02_IMG_20260715_193403.txt",
+      "split": "train",
+      "kind": "original",
+      "augmentation_seed": null,
+      "source_name": "IMG_20260715_193403.jpg",
+      "source_sha256": "e4c78678625cc1eae62e308dd14578db5bf1c3bca40b4f7196b1a63350b90a69",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193403.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.619593620300293,
+          0.5694685816764832,
+          0.38981374104817706,
+          0.4348771333694458
+        ],
+        [
+          1,
+          0.6195935885111491,
+          0.5694685935974121,
+          0.07410157521565755,
+          0.05864400863647461
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_02_IMG_20260715_193403_aug_01.jpg",
+      "label": "labels/train/src_02_IMG_20260715_193403_aug_01.txt",
+      "split": "train",
+      "kind": "aug_01",
+      "augmentation_seed": 5508,
+      "source_name": "IMG_20260715_193403.jpg",
+      "source_sha256": "e4c78678625cc1eae62e308dd14578db5bf1c3bca40b4f7196b1a63350b90a69",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193403.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.570874293645223,
+          0.5770540952682495,
+          0.5306045214335123,
+          0.5117495059967041
+        ],
+        [
+          1,
+          0.5711122830708821,
+          0.5775558948516846,
+          0.09361769358317057,
+          0.0720667839050293
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_02_IMG_20260715_193403_aug_02.jpg",
+      "label": "labels/train/src_02_IMG_20260715_193403_aug_02.txt",
+      "split": "train",
+      "kind": "aug_02",
+      "augmentation_seed": 5509,
+      "source_name": "IMG_20260715_193403.jpg",
+      "source_sha256": "e4c78678625cc1eae62e308dd14578db5bf1c3bca40b4f7196b1a63350b90a69",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193403.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.6330701033274333,
+          0.5902029275894165,
+          0.4858742078145345,
+          0.49582610130310056
+        ],
+        [
+          1,
+          0.6349217732747395,
+          0.5919424772262574,
+          0.0877209981282552,
+          0.06962714195251465
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_02_IMG_20260715_193403_aug_03.jpg",
+      "label": "labels/train/src_02_IMG_20260715_193403_aug_03.txt",
+      "split": "train",
+      "kind": "aug_03",
+      "augmentation_seed": 5510,
+      "source_name": "IMG_20260715_193403.jpg",
+      "source_sha256": "e4c78678625cc1eae62e308dd14578db5bf1c3bca40b4f7196b1a63350b90a69",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193403.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.6514893213907877,
+          0.5513411402702332,
+          0.5055585225423177,
+          0.5181699991226196
+        ],
+        [
+          1,
+          0.6534807205200195,
+          0.5512048721313476,
+          0.09072469075520834,
+          0.07283582687377929
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_02_IMG_20260715_193403_aug_04.jpg",
+      "label": "labels/train/src_02_IMG_20260715_193403_aug_04.txt",
+      "split": "train",
+      "kind": "aug_04",
+      "augmentation_seed": 5511,
+      "source_name": "IMG_20260715_193403.jpg",
+      "source_sha256": "e4c78678625cc1eae62e308dd14578db5bf1c3bca40b4f7196b1a63350b90a69",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193403.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.6396438121795655,
+          0.5626752138137817,
+          0.507429854075114,
+          0.4901872158050537
+        ],
+        [
+          1,
+          0.63962828318278,
+          0.5624980926513672,
+          0.0905469258626302,
+          0.06863746643066407
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_02_IMG_20260715_193403_aug_05.jpg",
+      "label": "labels/train/src_02_IMG_20260715_193403_aug_05.txt",
+      "split": "train",
+      "kind": "aug_05",
+      "augmentation_seed": 5512,
+      "source_name": "IMG_20260715_193403.jpg",
+      "source_sha256": "e4c78678625cc1eae62e308dd14578db5bf1c3bca40b4f7196b1a63350b90a69",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193403.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.5998974482218424,
+          0.5787649393081665,
+          0.35317738850911456,
+          0.3927645206451416
+        ],
+        [
+          1,
+          0.5993102073669434,
+          0.5797153234481811,
+          0.066972287495931,
+          0.053091573715209964
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_03_IMG_20260715_193407.jpg",
+      "label": "labels/train/src_03_IMG_20260715_193407.txt",
+      "split": "train",
+      "kind": "original",
+      "augmentation_seed": null,
+      "source_name": "IMG_20260715_193407.jpg",
+      "source_sha256": "5a6ee6f14be493c9a69597e73dc11dd40f21495847e741cfd54212d0555dd965",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193407.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.3562962849934896,
+          0.6105555534362793,
+          0.43703702290852864,
+          0.4344444274902344
+        ],
+        [
+          1,
+          0.36658833821614584,
+          0.5954971313476562,
+          0.07994613647460938,
+          0.058394432067871094
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_03_IMG_20260715_193407_aug_01.jpg",
+      "label": "labels/train/src_03_IMG_20260715_193407_aug_01.txt",
+      "split": "train",
+      "kind": "aug_01",
+      "augmentation_seed": 6508,
+      "source_name": "IMG_20260715_193407.jpg",
+      "source_sha256": "5a6ee6f14be493c9a69597e73dc11dd40f21495847e741cfd54212d0555dd965",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193407.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.3763093630472819,
+          0.6373129844665527,
+          0.4315109888712565,
+          0.4534273147583008
+        ],
+        [
+          1,
+          0.3671175320943197,
+          0.6214430809020997,
+          0.07880210876464844,
+          0.06165533065795899
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_03_IMG_20260715_193407_aug_02.jpg",
+      "label": "labels/train/src_03_IMG_20260715_193407_aug_02.txt",
+      "split": "train",
+      "kind": "aug_02",
+      "augmentation_seed": 6509,
+      "source_name": "IMG_20260715_193407.jpg",
+      "source_sha256": "5a6ee6f14be493c9a69597e73dc11dd40f21495847e741cfd54212d0555dd965",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193407.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.33749780654907224,
+          0.5998038291931153,
+          0.4230259577433268,
+          0.4137319564819336
+        ],
+        [
+          1,
+          0.34672528902689614,
+          0.58374502658844,
+          0.07736806869506836,
+          0.05521492958068848
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_03_IMG_20260715_193407_aug_03.jpg",
+      "label": "labels/train/src_03_IMG_20260715_193407_aug_03.txt",
+      "split": "train",
+      "kind": "aug_03",
+      "augmentation_seed": 6510,
+      "source_name": "IMG_20260715_193407.jpg",
+      "source_sha256": "5a6ee6f14be493c9a69597e73dc11dd40f21495847e741cfd54212d0555dd965",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193407.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.3846409797668457,
+          0.5781873822212219,
+          0.4175851821899414,
+          0.41116282939910886
+        ],
+        [
+          1,
+          0.39707744916280113,
+          0.5633589267730713,
+          0.07642342249552408,
+          0.05606260299682617
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_03_IMG_20260715_193407_aug_04.jpg",
+      "label": "labels/train/src_03_IMG_20260715_193407_aug_04.txt",
+      "split": "train",
+      "kind": "aug_04",
+      "augmentation_seed": 6511,
+      "source_name": "IMG_20260715_193407.jpg",
+      "source_sha256": "5a6ee6f14be493c9a69597e73dc11dd40f21495847e741cfd54212d0555dd965",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193407.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.3732367833455404,
+          0.6204057455062866,
+          0.4559705098470052,
+          0.4715782642364502
+        ],
+        [
+          1,
+          0.37380722363789876,
+          0.6044712781906127,
+          0.08135137557983399,
+          0.06362681388854981
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_03_IMG_20260715_193407_aug_05.jpg",
+      "label": "labels/train/src_03_IMG_20260715_193407_aug_05.txt",
+      "split": "train",
+      "kind": "aug_05",
+      "augmentation_seed": 6512,
+      "source_name": "IMG_20260715_193407.jpg",
+      "source_sha256": "5a6ee6f14be493c9a69597e73dc11dd40f21495847e741cfd54212d0555dd965",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193407.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.3679248650868734,
+          0.6076487183570862,
+          0.4414062817891439,
+          0.4157633543014526
+        ],
+        [
+          1,
+          0.3825158437093099,
+          0.5916860580444336,
+          0.0806887944539388,
+          0.05640983581542969
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_04_IMG_20260715_193410.jpg",
+      "label": "labels/train/src_04_IMG_20260715_193410.txt",
+      "split": "train",
+      "kind": "original",
+      "augmentation_seed": null,
+      "source_name": "IMG_20260715_193410.jpg",
+      "source_sha256": "32e0af5f18f48c5d8afea1e952f70b0e1f6802f1e671192a7c2aa986773e236e",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193410.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.4762963056564331,
+          0.4894444584846497,
+          0.47851853370666503,
+          0.5122222661972046
+        ],
+        [
+          1,
+          0.47706780433654783,
+          0.4827443599700928,
+          0.08943599065144857,
+          0.06859350204467773
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_04_IMG_20260715_193410_aug_01.jpg",
+      "label": "labels/train/src_04_IMG_20260715_193410_aug_01.txt",
+      "split": "train",
+      "kind": "aug_01",
+      "augmentation_seed": 7508,
+      "source_name": "IMG_20260715_193410.jpg",
+      "source_sha256": "32e0af5f18f48c5d8afea1e952f70b0e1f6802f1e671192a7c2aa986773e236e",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193410.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.5056939522425333,
+          0.47589746713638303,
+          0.581280501683553,
+          0.5869467496871948
+        ],
+        [
+          1,
+          0.5052534262339274,
+          0.4625181436538696,
+          0.10435393651326498,
+          0.0819739818572998
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_04_IMG_20260715_193410_aug_02.jpg",
+      "label": "labels/train/src_04_IMG_20260715_193410_aug_02.txt",
+      "split": "train",
+      "kind": "aug_02",
+      "augmentation_seed": 7509,
+      "source_name": "IMG_20260715_193410.jpg",
+      "source_sha256": "32e0af5f18f48c5d8afea1e952f70b0e1f6802f1e671192a7c2aa986773e236e",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193410.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.455547293027242,
+          0.48915388584136965,
+          0.4366838614145915,
+          0.4867381572723389
+        ],
+        [
+          1,
+          0.461770757039388,
+          0.49160921573638916,
+          0.08265495300292969,
+          0.06645407676696777
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_04_IMG_20260715_193410_aug_03.jpg",
+      "label": "labels/train/src_04_IMG_20260715_193410_aug_03.txt",
+      "split": "train",
+      "kind": "aug_03",
+      "augmentation_seed": 7510,
+      "source_name": "IMG_20260715_193410.jpg",
+      "source_sha256": "32e0af5f18f48c5d8afea1e952f70b0e1f6802f1e671192a7c2aa986773e236e",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193410.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.4226126035054525,
+          0.5056689500808715,
+          0.5724921544392904,
+          0.580707597732544
+        ],
+        [
+          1,
+          0.42071226437886555,
+          0.4965803861618042,
+          0.10316445032755533,
+          0.08097386360168457
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_04_IMG_20260715_193410_aug_04.jpg",
+      "label": "labels/train/src_04_IMG_20260715_193410_aug_04.txt",
+      "split": "train",
+      "kind": "aug_04",
+      "augmentation_seed": 7511,
+      "source_name": "IMG_20260715_193410.jpg",
+      "source_sha256": "32e0af5f18f48c5d8afea1e952f70b0e1f6802f1e671192a7c2aa986773e236e",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193410.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.45452441374460856,
+          0.521547818183899,
+          0.46015016237894696,
+          0.46799426078796386
+        ],
+        [
+          1,
+          0.45503436724344887,
+          0.5145901203155517,
+          0.08466685612996419,
+          0.06399879455566407
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_04_IMG_20260715_193410_aug_05.jpg",
+      "label": "labels/train/src_04_IMG_20260715_193410_aug_05.txt",
+      "split": "train",
+      "kind": "aug_05",
+      "augmentation_seed": 7512,
+      "source_name": "IMG_20260715_193410.jpg",
+      "source_sha256": "32e0af5f18f48c5d8afea1e952f70b0e1f6802f1e671192a7c2aa986773e236e",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193410.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.447054918607076,
+          0.47084221839904783,
+          0.42595534324645995,
+          0.4622195243835449
+        ],
+        [
+          1,
+          0.45346028010050454,
+          0.47320756912231443,
+          0.07944278717041016,
+          0.06304244995117188
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_05_IMG_20260715_193414.jpg",
+      "label": "labels/train/src_05_IMG_20260715_193414.txt",
+      "split": "train",
+      "kind": "original",
+      "augmentation_seed": null,
+      "source_name": "IMG_20260715_193414.jpg",
+      "source_sha256": "7b2b1eea37d44906b2c64a11451406e68fa51ed83fcfe130634850a1e0a5a957",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193414.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.7017027219136556,
+          0.4362559080123901,
+          0.5711830774943034,
+          0.44805302619934084
+        ],
+        [
+          1,
+          0.7017027219136556,
+          0.436255955696106,
+          0.10268561045328777,
+          0.06461567878723144
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_05_IMG_20260715_193414_aug_01.jpg",
+      "label": "labels/train/src_05_IMG_20260715_193414_aug_01.txt",
+      "split": "train",
+      "kind": "aug_01",
+      "augmentation_seed": 8508,
+      "source_name": "IMG_20260715_193414.jpg",
+      "source_sha256": "7b2b1eea37d44906b2c64a11451406e68fa51ed83fcfe130634850a1e0a5a957",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193414.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.6591788291931152,
+          0.3941823303699493,
+          0.5314667383829753,
+          0.4210171103477478
+        ],
+        [
+          1,
+          0.6602373441060384,
+          0.39394369125366213,
+          0.09293956756591797,
+          0.06261768341064453
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_05_IMG_20260715_193414_aug_02.jpg",
+      "label": "labels/train/src_05_IMG_20260715_193414_aug_02.txt",
+      "split": "train",
+      "kind": "aug_02",
+      "augmentation_seed": 8509,
+      "source_name": "IMG_20260715_193414.jpg",
+      "source_sha256": "7b2b1eea37d44906b2c64a11451406e68fa51ed83fcfe130634850a1e0a5a957",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193414.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.6580652554829916,
+          0.42907899618148804,
+          0.591020139058431,
+          0.4616482019424438
+        ],
+        [
+          1,
+          0.660651969909668,
+          0.4294760704040527,
+          0.10342470804850261,
+          0.0687363624572754
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_05_IMG_20260715_193414_aug_03.jpg",
+      "label": "labels/train/src_05_IMG_20260715_193414_aug_03.txt",
+      "split": "train",
+      "kind": "aug_03",
+      "augmentation_seed": 8510,
+      "source_name": "IMG_20260715_193414.jpg",
+      "source_sha256": "7b2b1eea37d44906b2c64a11451406e68fa51ed83fcfe130634850a1e0a5a957",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193414.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.6816386381785074,
+          0.4445356249809265,
+          0.6346393903096517,
+          0.5013139009475708
+        ],
+        [
+          1,
+          0.6936271667480469,
+          0.44421560764312745,
+          0.1133172353108724,
+          0.07570052146911621
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_05_IMG_20260715_193414_aug_04.jpg",
+      "label": "labels/train/src_05_IMG_20260715_193414_aug_04.txt",
+      "split": "train",
+      "kind": "aug_04",
+      "augmentation_seed": 8511,
+      "source_name": "IMG_20260715_193414.jpg",
+      "source_sha256": "7b2b1eea37d44906b2c64a11451406e68fa51ed83fcfe130634850a1e0a5a957",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193414.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.7232188065846761,
+          0.46386576890945436,
+          0.4472350756327311,
+          0.3622677564620972
+        ],
+        [
+          1,
+          0.7230830192565918,
+          0.4641596794128418,
+          0.08379192352294922,
+          0.04979009628295898
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_05_IMG_20260715_193414_aug_05.jpg",
+      "label": "labels/train/src_05_IMG_20260715_193414_aug_05.txt",
+      "split": "train",
+      "kind": "aug_05",
+      "augmentation_seed": 8512,
+      "source_name": "IMG_20260715_193414.jpg",
+      "source_sha256": "7b2b1eea37d44906b2c64a11451406e68fa51ed83fcfe130634850a1e0a5a957",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193414.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.7262505213419597,
+          0.3980852425098419,
+          0.5454156239827473,
+          0.460490357875824
+        ],
+        [
+          1,
+          0.7406060536702473,
+          0.39511215686798096,
+          0.10287679036458333,
+          0.06614441871643066
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_06_IMG_20260715_193416.jpg",
+      "label": "labels/train/src_06_IMG_20260715_193416.txt",
+      "split": "train",
+      "kind": "original",
+      "augmentation_seed": null,
+      "source_name": "IMG_20260715_193416.jpg",
+      "source_sha256": "0fa857d0bb659738e97a48ec9696807f5d59771061ddee26c207dc0ef72efcb6",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193416.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.4674073855082194,
+          0.5105555772781372,
+          0.5081481297810873,
+          0.6566667079925537
+        ],
+        [
+          1,
+          0.4862809340159098,
+          0.4928232431411743,
+          0.09297844568888346,
+          0.0779798984527588
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_06_IMG_20260715_193416_aug_01.jpg",
+      "label": "labels/train/src_06_IMG_20260715_193416_aug_01.txt",
+      "split": "train",
+      "kind": "aug_01",
+      "augmentation_seed": 9508,
+      "source_name": "IMG_20260715_193416.jpg",
+      "source_sha256": "0fa857d0bb659738e97a48ec9696807f5d59771061ddee26c207dc0ef72efcb6",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193416.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.47079536120096843,
+          0.4947820544242859,
+          0.5125624656677246,
+          0.6062468767166138
+        ],
+        [
+          1,
+          0.49114945729573567,
+          0.4702592849731445,
+          0.09180285135904948,
+          0.07160663604736328
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_06_IMG_20260715_193416_aug_02.jpg",
+      "label": "labels/train/src_06_IMG_20260715_193416_aug_02.txt",
+      "split": "train",
+      "kind": "aug_02",
+      "augmentation_seed": 9509,
+      "source_name": "IMG_20260715_193416.jpg",
+      "source_sha256": "0fa857d0bb659738e97a48ec9696807f5d59771061ddee26c207dc0ef72efcb6",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193416.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.45628217061360676,
+          0.48518204092979433,
+          0.5572184244791667,
+          0.6502843022346496
+        ],
+        [
+          1,
+          0.47701244354248046,
+          0.4529846429824829,
+          0.09896844228108724,
+          0.07790045738220215
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_06_IMG_20260715_193416_aug_03.jpg",
+      "label": "labels/train/src_06_IMG_20260715_193416_aug_03.txt",
+      "split": "train",
+      "kind": "aug_03",
+      "augmentation_seed": 9510,
+      "source_name": "IMG_20260715_193416.jpg",
+      "source_sha256": "0fa857d0bb659738e97a48ec9696807f5d59771061ddee26c207dc0ef72efcb6",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193416.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.4505782047907511,
+          0.5332227349281311,
+          0.5003444194793701,
+          0.6763365507125855
+        ],
+        [
+          1,
+          0.4740856329600016,
+          0.5228172063827514,
+          0.09170955022176107,
+          0.08260197639465332
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_06_IMG_20260715_193416_aug_04.jpg",
+      "label": "labels/train/src_06_IMG_20260715_193416_aug_04.txt",
+      "split": "train",
+      "kind": "aug_04",
+      "augmentation_seed": 9511,
+      "source_name": "IMG_20260715_193416.jpg",
+      "source_sha256": "0fa857d0bb659738e97a48ec9696807f5d59771061ddee26c207dc0ef72efcb6",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193416.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.42550157705942787,
+          0.47796576023101806,
+          0.4321822961171468,
+          0.5606127262115479
+        ],
+        [
+          1,
+          0.46524569193522136,
+          0.48174824714660647,
+          0.07771650950113933,
+          0.07261695861816406
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_06_IMG_20260715_193416_aug_05.jpg",
+      "label": "labels/train/src_06_IMG_20260715_193416_aug_05.txt",
+      "split": "train",
+      "kind": "aug_05",
+      "augmentation_seed": 9512,
+      "source_name": "IMG_20260715_193416.jpg",
+      "source_sha256": "0fa857d0bb659738e97a48ec9696807f5d59771061ddee26c207dc0ef72efcb6",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193416.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.49465184211730956,
+          0.5059708237648011,
+          0.4373504956563314,
+          0.5865618467330933
+        ],
+        [
+          1,
+          0.5123387336730957,
+          0.4988726615905762,
+          0.08047669728597005,
+          0.07198534011840821
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_07_IMG_20260715_193419.jpg",
+      "label": "labels/train/src_07_IMG_20260715_193419.txt",
+      "split": "train",
+      "kind": "original",
+      "augmentation_seed": null,
+      "source_name": "IMG_20260715_193419.jpg",
+      "source_sha256": "72c322a6ffaf042f349cd1e8a8b78c3e5125fecfd83bc74b5fcba23dd2b96cb7",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193419.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.45635916392008463,
+          0.46329048871994016,
+          0.45941619873046874,
+          0.34915449619293215
+        ],
+        [
+          1,
+          0.45635916392008463,
+          0.46329050064086913,
+          0.08741671244303385,
+          0.0470916748046875
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_07_IMG_20260715_193419_aug_01.jpg",
+      "label": "labels/train/src_07_IMG_20260715_193419_aug_01.txt",
+      "split": "train",
+      "kind": "aug_01",
+      "augmentation_seed": 10508,
+      "source_name": "IMG_20260715_193419.jpg",
+      "source_sha256": "72c322a6ffaf042f349cd1e8a8b78c3e5125fecfd83bc74b5fcba23dd2b96cb7",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193419.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.4405719757080078,
+          0.4789165139198303,
+          0.5120028177897136,
+          0.37611463069915774
+        ],
+        [
+          1,
+          0.4406429290771484,
+          0.47742538452148436,
+          0.09340648651123047,
+          0.053186988830566405
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_07_IMG_20260715_193419_aug_02.jpg",
+      "label": "labels/train/src_07_IMG_20260715_193419_aug_02.txt",
+      "split": "train",
+      "kind": "aug_02",
+      "augmentation_seed": 10509,
+      "source_name": "IMG_20260715_193419.jpg",
+      "source_sha256": "72c322a6ffaf042f349cd1e8a8b78c3e5125fecfd83bc74b5fcba23dd2b96cb7",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193419.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.4744475762049357,
+          0.4544904589653015,
+          0.4744370619455973,
+          0.3647547960281372
+        ],
+        [
+          1,
+          0.4751872539520264,
+          0.4549551248550415,
+          0.09011386235555013,
+          0.049704980850219724
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_07_IMG_20260715_193419_aug_03.jpg",
+      "label": "labels/train/src_07_IMG_20260715_193419_aug_03.txt",
+      "split": "train",
+      "kind": "aug_03",
+      "augmentation_seed": 10510,
+      "source_name": "IMG_20260715_193419.jpg",
+      "source_sha256": "72c322a6ffaf042f349cd1e8a8b78c3e5125fecfd83bc74b5fcba23dd2b96cb7",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193419.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.46730589866638184,
+          0.47032651901245115,
+          0.497939395904541,
+          0.3766197204589844
+        ],
+        [
+          1,
+          0.4684380690256755,
+          0.47135913372039795,
+          0.09349050521850585,
+          0.05167689323425293
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_07_IMG_20260715_193419_aug_04.jpg",
+      "label": "labels/train/src_07_IMG_20260715_193419_aug_04.txt",
+      "split": "train",
+      "kind": "aug_04",
+      "augmentation_seed": 10511,
+      "source_name": "IMG_20260715_193419.jpg",
+      "source_sha256": "72c322a6ffaf042f349cd1e8a8b78c3e5125fecfd83bc74b5fcba23dd2b96cb7",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193419.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.44441162745157875,
+          0.4440248370170593,
+          0.5163946151733398,
+          0.39771788120269774
+        ],
+        [
+          1,
+          0.44370579719543457,
+          0.44446864128112795,
+          0.0953340212504069,
+          0.05558853149414063
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_07_IMG_20260715_193419_aug_05.jpg",
+      "label": "labels/train/src_07_IMG_20260715_193419_aug_05.txt",
+      "split": "train",
+      "kind": "aug_05",
+      "augmentation_seed": 10512,
+      "source_name": "IMG_20260715_193419.jpg",
+      "source_sha256": "72c322a6ffaf042f349cd1e8a8b78c3e5125fecfd83bc74b5fcba23dd2b96cb7",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193419.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.4199801802635193,
+          0.45584473609924314,
+          0.576797604560852,
+          0.4298299789428711
+        ],
+        [
+          1,
+          0.42088591257731117,
+          0.45540173053741456,
+          0.10481395721435546,
+          0.06110415458679199
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_08_IMG_20260715_193436.jpg",
+      "label": "labels/train/src_08_IMG_20260715_193436.txt",
+      "split": "train",
+      "kind": "original",
+      "augmentation_seed": null,
+      "source_name": "IMG_20260715_193436.jpg",
+      "source_sha256": "07e06e7cd655f42215102e15a99a6ab591a24753a0967c3bdc7b5bcb05b36d23",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193436.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.6851851781209309,
+          0.5616666793823242,
+          0.22666664123535157,
+          0.25
+        ],
+        [
+          1,
+          0.6823216120402018,
+          0.5560343027114868,
+          0.04250602722167969,
+          0.03328089714050293
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_08_IMG_20260715_193436_aug_01.jpg",
+      "label": "labels/train/src_08_IMG_20260715_193436_aug_01.txt",
+      "split": "train",
+      "kind": "aug_01",
+      "augmentation_seed": 11508,
+      "source_name": "IMG_20260715_193436.jpg",
+      "source_sha256": "07e06e7cd655f42215102e15a99a6ab591a24753a0967c3bdc7b5bcb05b36d23",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193436.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.6877696355183919,
+          0.5794417381286621,
+          0.2446545918782552,
+          0.2549346923828125
+        ],
+        [
+          1,
+          0.6844655036926269,
+          0.5704067945480347,
+          0.04470806121826172,
+          0.035232019424438474
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_08_IMG_20260715_193436_aug_02.jpg",
+      "label": "labels/train/src_08_IMG_20260715_193436_aug_02.txt",
+      "split": "train",
+      "kind": "aug_02",
+      "augmentation_seed": 11509,
+      "source_name": "IMG_20260715_193436.jpg",
+      "source_sha256": "07e06e7cd655f42215102e15a99a6ab591a24753a0967c3bdc7b5bcb05b36d23",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193436.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.7292612075805665,
+          0.5042569518089295,
+          0.2387462615966797,
+          0.23612816333770753
+        ],
+        [
+          1,
+          0.7219923337300619,
+          0.5071516990661621,
+          0.04357611338297526,
+          0.03252286911010742
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_08_IMG_20260715_193436_aug_03.jpg",
+      "label": "labels/train/src_08_IMG_20260715_193436_aug_03.txt",
+      "split": "train",
+      "kind": "aug_03",
+      "augmentation_seed": 11510,
+      "source_name": "IMG_20260715_193436.jpg",
+      "source_sha256": "07e06e7cd655f42215102e15a99a6ab591a24753a0967c3bdc7b5bcb05b36d23",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193436.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.6694194793701171,
+          0.5397878170013428,
+          0.23446858723958333,
+          0.27215089797973635
+        ],
+        [
+          1,
+          0.6635056813557942,
+          0.5364412546157837,
+          0.043845748901367186,
+          0.035206174850463866
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_08_IMG_20260715_193436_aug_04.jpg",
+      "label": "labels/train/src_08_IMG_20260715_193436_aug_04.txt",
+      "split": "train",
+      "kind": "aug_04",
+      "augmentation_seed": 11511,
+      "source_name": "IMG_20260715_193436.jpg",
+      "source_sha256": "07e06e7cd655f42215102e15a99a6ab591a24753a0967c3bdc7b5bcb05b36d23",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193436.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.7085714975992838,
+          0.5091518998146057,
+          0.22060203552246094,
+          0.22359654903411866
+        ],
+        [
+          1,
+          0.7024771690368652,
+          0.5118559837341309,
+          0.03982194264729818,
+          0.031207942962646486
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_08_IMG_20260715_193436_aug_05.jpg",
+      "label": "labels/train/src_08_IMG_20260715_193436_aug_05.txt",
+      "split": "train",
+      "kind": "aug_05",
+      "augmentation_seed": 11512,
+      "source_name": "IMG_20260715_193436.jpg",
+      "source_sha256": "07e06e7cd655f42215102e15a99a6ab591a24753a0967c3bdc7b5bcb05b36d23",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193436.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.6784699440002442,
+          0.5887307167053223,
+          0.30477174123128253,
+          0.2914555549621582
+        ],
+        [
+          1,
+          0.6745411237080892,
+          0.5793884754180908,
+          0.05341688791910807,
+          0.041538429260253903
+        ]
+      ]
+    },
+    {
+      "image": "images/val/src_09_IMG_20260715_193438.jpg",
+      "label": "labels/val/src_09_IMG_20260715_193438.txt",
+      "split": "val",
+      "kind": "original",
+      "augmentation_seed": null,
+      "source_name": "IMG_20260715_193438.jpg",
+      "source_sha256": "5b9513f6f62bc228a9d7638eb3474489562a8757b090a137022b622d055a5006",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193438.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.7548147837320963,
+          0.33555555939674375,
+          0.2651851654052734,
+          0.3022222399711609
+        ],
+        [
+          1,
+          0.7491382280985515,
+          0.339778208732605,
+          0.0495181401570638,
+          0.04080719947814941
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_10_IMG_20260715_193444.jpg",
+      "label": "labels/train/src_10_IMG_20260715_193444.txt",
+      "split": "train",
+      "kind": "original",
+      "augmentation_seed": null,
+      "source_name": "IMG_20260715_193444.jpg",
+      "source_sha256": "8fffbe5cd048a738b0464b76e8100649a0ffe133022c9e3be18f60a5aa25a65b",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193444.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.5165685017903646,
+          0.5798359870910644,
+          0.24061431884765624,
+          0.26387596130371094
+        ],
+        [
+          1,
+          0.5165685335795085,
+          0.5798360347747803,
+          0.04442450205485026,
+          0.03621597290039062
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_10_IMG_20260715_193444_aug_01.jpg",
+      "label": "labels/train/src_10_IMG_20260715_193444_aug_01.txt",
+      "split": "train",
+      "kind": "aug_01",
+      "augmentation_seed": 13508,
+      "source_name": "IMG_20260715_193444.jpg",
+      "source_sha256": "8fffbe5cd048a738b0464b76e8100649a0ffe133022c9e3be18f60a5aa25a65b",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193444.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.5199139912923177,
+          0.5966913938522339,
+          0.225848388671875,
+          0.2560126781463623
+        ],
+        [
+          1,
+          0.5202099641164144,
+          0.5971457242965699,
+          0.04194345474243164,
+          0.0352017879486084
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_10_IMG_20260715_193444_aug_02.jpg",
+      "label": "labels/train/src_10_IMG_20260715_193444_aug_02.txt",
+      "split": "train",
+      "kind": "aug_02",
+      "augmentation_seed": 13509,
+      "source_name": "IMG_20260715_193444.jpg",
+      "source_sha256": "8fffbe5cd048a738b0464b76e8100649a0ffe133022c9e3be18f60a5aa25a65b",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193444.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.4931999524434408,
+          0.5694047212600708,
+          0.2520041783650716,
+          0.2723060131072998
+        ],
+        [
+          1,
+          0.49305089314778644,
+          0.5694529294967652,
+          0.04659589131673177,
+          0.03700699806213379
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_10_IMG_20260715_193444_aug_03.jpg",
+      "label": "labels/train/src_10_IMG_20260715_193444_aug_03.txt",
+      "split": "train",
+      "kind": "aug_03",
+      "augmentation_seed": 13510,
+      "source_name": "IMG_20260715_193444.jpg",
+      "source_sha256": "8fffbe5cd048a738b0464b76e8100649a0ffe133022c9e3be18f60a5aa25a65b",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193444.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.4768805027008057,
+          0.6000038862228394,
+          0.21152359644571941,
+          0.24011082649230958
+        ],
+        [
+          1,
+          0.4768072764078776,
+          0.600158429145813,
+          0.03965905507405599,
+          0.03253846168518067
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_10_IMG_20260715_193444_aug_04.jpg",
+      "label": "labels/train/src_10_IMG_20260715_193444_aug_04.txt",
+      "split": "train",
+      "kind": "aug_04",
+      "augmentation_seed": 13511,
+      "source_name": "IMG_20260715_193444.jpg",
+      "source_sha256": "8fffbe5cd048a738b0464b76e8100649a0ffe133022c9e3be18f60a5aa25a65b",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193444.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.49915499687194825,
+          0.6110322713851929,
+          0.27800416946411133,
+          0.28146023750305177
+        ],
+        [
+          1,
+          0.49904802640279133,
+          0.6104860305786133,
+          0.049761168162028,
+          0.03941802978515625
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_10_IMG_20260715_193444_aug_05.jpg",
+      "label": "labels/train/src_10_IMG_20260715_193444_aug_05.txt",
+      "split": "train",
+      "kind": "aug_05",
+      "augmentation_seed": 13512,
+      "source_name": "IMG_20260715_193444.jpg",
+      "source_sha256": "8fffbe5cd048a738b0464b76e8100649a0ffe133022c9e3be18f60a5aa25a65b",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_193444.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.520627784729004,
+          0.5896762609481812,
+          0.26421470642089845,
+          0.2772240161895752
+        ],
+        [
+          1,
+          0.5199392000834148,
+          0.5902219772338867,
+          0.047921943664550784,
+          0.038607311248779294
+        ]
+      ]
+    },
+    {
+      "image": "images/test/src_11_IMG_20260715_202354.jpg",
+      "label": "labels/test/src_11_IMG_20260715_202354.txt",
+      "split": "test",
+      "kind": "original",
+      "augmentation_seed": null,
+      "source_name": "IMG_20260715_202354.jpg",
+      "source_sha256": "c29a0d099515daa098205e007099b1521a2791c72e3f345354beecaee424b8e6",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202354.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.48740742206573484,
+          0.5461110830307007,
+          0.6014815171559652,
+          0.5988888263702392
+        ],
+        [
+          1,
+          0.47267581621805826,
+          0.5400870561599731,
+          0.11080745061238607,
+          0.08260865211486816
+        ]
+      ]
+    },
+    {
+      "image": "images/val/src_12_IMG_20260715_202408.jpg",
+      "label": "labels/val/src_12_IMG_20260715_202408.txt",
+      "split": "val",
+      "kind": "original",
+      "augmentation_seed": null,
+      "source_name": "IMG_20260715_202408.jpg",
+      "source_sha256": "666b65f28cf63d72b6ef290cef5ec6843991be0aa882030a7b3eebb3e0a58176",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202408.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.4594444274902344,
+          0.45333333015441896,
+          0.36111106872558596,
+          0.3377777417500814
+        ],
+        [
+          1,
+          0.4594444513320923,
+          0.4533333460489909,
+          0.06878304481506348,
+          0.04549191792805989
+        ]
+      ]
+    },
+    {
+      "image": "images/test/src_13_IMG_20260715_202412.jpg",
+      "label": "labels/test/src_13_IMG_20260715_202412.txt",
+      "split": "test",
+      "kind": "original",
+      "augmentation_seed": null,
+      "source_name": "IMG_20260715_202412.jpg",
+      "source_sha256": "f6c506f1f910a2c3aed42e71caffb26d135f606a97f85eb4b201ab30db480570",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202412.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.38888889948527017,
+          0.5005555629730225,
+          0.3096296310424805,
+          0.35222225189208983
+        ],
+        [
+          1,
+          0.4202481110890706,
+          0.5100947380065918,
+          0.05081262588500977,
+          0.05166702270507813
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_14_IMG_20260715_202423.jpg",
+      "label": "labels/train/src_14_IMG_20260715_202423.txt",
+      "split": "train",
+      "kind": "original",
+      "augmentation_seed": null,
+      "source_name": "IMG_20260715_202423.jpg",
+      "source_sha256": "012cf4be2111777fe0bbf85ee4f46dd123779e498e2a979d584d24b40a785f14",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202423.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.4148148020108541,
+          0.40277777910232543,
+          0.6903703451156616,
+          0.5877777814865113
+        ],
+        [
+          1,
+          0.45440006256103516,
+          0.3673430562019348,
+          0.12254072825113932,
+          0.07989861965179443
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_14_IMG_20260715_202423_aug_01.jpg",
+      "label": "labels/train/src_14_IMG_20260715_202423_aug_01.txt",
+      "split": "train",
+      "kind": "aug_01",
+      "augmentation_seed": 17508,
+      "source_name": "IMG_20260715_202423.jpg",
+      "source_sha256": "012cf4be2111777fe0bbf85ee4f46dd123779e498e2a979d584d24b40a785f14",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202423.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.40820753971735635,
+          0.44382583498954775,
+          0.7113054354985555,
+          0.5784226059913635
+        ],
+        [
+          1,
+          0.4006126880645752,
+          0.4039505958557129,
+          0.12047192255655924,
+          0.0767104148864746
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_14_IMG_20260715_202423_aug_02.jpg",
+      "label": "labels/train/src_14_IMG_20260715_202423_aug_02.txt",
+      "split": "train",
+      "kind": "aug_02",
+      "augmentation_seed": 17509,
+      "source_name": "IMG_20260715_202423.jpg",
+      "source_sha256": "012cf4be2111777fe0bbf85ee4f46dd123779e498e2a979d584d24b40a785f14",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202423.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.4108886400858561,
+          0.43556098341941835,
+          0.6119949976603191,
+          0.48649455308914186
+        ],
+        [
+          1,
+          0.42898476918538414,
+          0.40557088851928713,
+          0.10393873850504558,
+          0.06465177536010742
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_14_IMG_20260715_202423_aug_03.jpg",
+      "label": "labels/train/src_14_IMG_20260715_202423_aug_03.txt",
+      "split": "train",
+      "kind": "aug_03",
+      "augmentation_seed": 17510,
+      "source_name": "IMG_20260715_202423.jpg",
+      "source_sha256": "012cf4be2111777fe0bbf85ee4f46dd123779e498e2a979d584d24b40a785f14",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202423.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.4666070699691772,
+          0.4177056193351746,
+          0.7458061695098877,
+          0.6499082803726196
+        ],
+        [
+          1,
+          0.4418716589609782,
+          0.37429218292236327,
+          0.13063510258992514,
+          0.08822660446166992
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_14_IMG_20260715_202423_aug_04.jpg",
+      "label": "labels/train/src_14_IMG_20260715_202423_aug_04.txt",
+      "split": "train",
+      "kind": "aug_04",
+      "augmentation_seed": 17511,
+      "source_name": "IMG_20260715_202423.jpg",
+      "source_sha256": "012cf4be2111777fe0bbf85ee4f46dd123779e498e2a979d584d24b40a785f14",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202423.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.48404479026794434,
+          0.4226312279701233,
+          0.7249764442443848,
+          0.6345930814743042
+        ],
+        [
+          1,
+          0.442940362294515,
+          0.3818002581596375,
+          0.13167304992675782,
+          0.0864727258682251
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_14_IMG_20260715_202423_aug_05.jpg",
+      "label": "labels/train/src_14_IMG_20260715_202423_aug_05.txt",
+      "split": "train",
+      "kind": "aug_05",
+      "augmentation_seed": 17512,
+      "source_name": "IMG_20260715_202423.jpg",
+      "source_sha256": "012cf4be2111777fe0bbf85ee4f46dd123779e498e2a979d584d24b40a785f14",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202423.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.44090026219685874,
+          0.4149353176355362,
+          0.7937922795613607,
+          0.6782044112682343
+        ],
+        [
+          1,
+          0.49176236788431804,
+          0.37844685316085813,
+          0.14079103469848633,
+          0.09517357349395753
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_15_IMG_20260715_202427.jpg",
+      "label": "labels/train/src_15_IMG_20260715_202427.txt",
+      "split": "train",
+      "kind": "original",
+      "augmentation_seed": null,
+      "source_name": "IMG_20260715_202427.jpg",
+      "source_sha256": "9cc3dcff6d04ccb0043fdd83e7422e4f76d532f69f9429681fc6ac8a7216ee61",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202427.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.3385185162226359,
+          0.45333335399627683,
+          0.3985185146331787,
+          0.37555556297302245
+        ],
+        [
+          1,
+          0.3296078681945801,
+          0.4382211685180664,
+          0.07151292165120443,
+          0.05267181396484375
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_15_IMG_20260715_202427_aug_01.jpg",
+      "label": "labels/train/src_15_IMG_20260715_202427_aug_01.txt",
+      "split": "train",
+      "kind": "aug_01",
+      "augmentation_seed": 18508,
+      "source_name": "IMG_20260715_202427.jpg",
+      "source_sha256": "9cc3dcff6d04ccb0043fdd83e7422e4f76d532f69f9429681fc6ac8a7216ee61",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202427.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.2836172342300415,
+          0.5041642427444458,
+          0.48107104301452636,
+          0.42147459983825686
+        ],
+        [
+          1,
+          0.2704771518707275,
+          0.48633952140808107,
+          0.08220917383829753,
+          0.06179943084716797
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_15_IMG_20260715_202427_aug_02.jpg",
+      "label": "labels/train/src_15_IMG_20260715_202427_aug_02.txt",
+      "split": "train",
+      "kind": "aug_02",
+      "augmentation_seed": 18509,
+      "source_name": "IMG_20260715_202427.jpg",
+      "source_sha256": "9cc3dcff6d04ccb0043fdd83e7422e4f76d532f69f9429681fc6ac8a7216ee61",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202427.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.36856575806935626,
+          0.45278090238571167,
+          0.3997925917307536,
+          0.3760445833206177
+        ],
+        [
+          1,
+          0.361462926864624,
+          0.43758254051208495,
+          0.07090762456258139,
+          0.05320615768432617
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_15_IMG_20260715_202427_aug_03.jpg",
+      "label": "labels/train/src_15_IMG_20260715_202427_aug_03.txt",
+      "split": "train",
+      "kind": "aug_03",
+      "augmentation_seed": 18510,
+      "source_name": "IMG_20260715_202427.jpg",
+      "source_sha256": "9cc3dcff6d04ccb0043fdd83e7422e4f76d532f69f9429681fc6ac8a7216ee61",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202427.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.3412674268086751,
+          0.45050749778747556,
+          0.40807310740152997,
+          0.38396692276000977
+        ],
+        [
+          1,
+          0.33337979316711425,
+          0.43483858108520507,
+          0.07336206436157226,
+          0.053938102722167966
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_15_IMG_20260715_202427_aug_04.jpg",
+      "label": "labels/train/src_15_IMG_20260715_202427_aug_04.txt",
+      "split": "train",
+      "kind": "aug_04",
+      "augmentation_seed": 18511,
+      "source_name": "IMG_20260715_202427.jpg",
+      "source_sha256": "9cc3dcff6d04ccb0043fdd83e7422e4f76d532f69f9429681fc6ac8a7216ee61",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202427.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.35287556250890095,
+          0.4600534439086914,
+          0.4886808156967163,
+          0.4169663429260254
+        ],
+        [
+          1,
+          0.34182740847269694,
+          0.4423459768295288,
+          0.0833592414855957,
+          0.060894346237182616
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_15_IMG_20260715_202427_aug_05.jpg",
+      "label": "labels/train/src_15_IMG_20260715_202427_aug_05.txt",
+      "split": "train",
+      "kind": "aug_05",
+      "augmentation_seed": 18512,
+      "source_name": "IMG_20260715_202427.jpg",
+      "source_sha256": "9cc3dcff6d04ccb0043fdd83e7422e4f76d532f69f9429681fc6ac8a7216ee61",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202427.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.3391079982121786,
+          0.4384780406951904,
+          0.32318355242411295,
+          0.33024005889892577
+        ],
+        [
+          1,
+          0.3312341054280599,
+          0.4255486726760864,
+          0.06014804840087891,
+          0.045340967178344724
+        ]
+      ]
+    },
+    {
+      "image": "images/val/src_16_IMG_20260715_202437.jpg",
+      "label": "labels/val/src_16_IMG_20260715_202437.txt",
+      "split": "val",
+      "kind": "original",
+      "augmentation_seed": null,
+      "source_name": "IMG_20260715_202437.jpg",
+      "source_sha256": "42ada2d56b579ef34f432da1aa6d4368ff3a95055f1aa6d19ef39cceddae0ef8",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202437.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.39333333969116213,
+          0.5844444513320923,
+          0.614814821879069,
+          0.4866666316986084
+        ],
+        [
+          1,
+          0.4358147303263346,
+          0.5467266082763672,
+          0.10057411193847657,
+          0.07802104949951172
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_17_IMG_20260715_202442.jpg",
+      "label": "labels/train/src_17_IMG_20260715_202442.txt",
+      "split": "train",
+      "kind": "original",
+      "augmentation_seed": null,
+      "source_name": "IMG_20260715_202442.jpg",
+      "source_sha256": "5d0bdc2735baa0b656948e9100eebbe3e3b478177ca7b41e1095330eaaa1da02",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202442.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.43925925890604656,
+          0.5205555438995362,
+          0.3214814821879069,
+          0.3411110877990723
+        ],
+        [
+          1,
+          0.4524218241373698,
+          0.5137576580047607,
+          0.05978577931722005,
+          0.04681110382080078
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_17_IMG_20260715_202442_aug_01.jpg",
+      "label": "labels/train/src_17_IMG_20260715_202442_aug_01.txt",
+      "split": "train",
+      "kind": "aug_01",
+      "augmentation_seed": 20508,
+      "source_name": "IMG_20260715_202442.jpg",
+      "source_sha256": "5d0bdc2735baa0b656948e9100eebbe3e3b478177ca7b41e1095330eaaa1da02",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202442.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.43670156796773274,
+          0.5137917876243592,
+          0.31764262517293296,
+          0.3057323694229126
+        ],
+        [
+          1,
+          0.43080816268920896,
+          0.5014762878417969,
+          0.05859241485595703,
+          0.04135332107543945
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_17_IMG_20260715_202442_aug_02.jpg",
+      "label": "labels/train/src_17_IMG_20260715_202442_aug_02.txt",
+      "split": "train",
+      "kind": "aug_02",
+      "augmentation_seed": 20509,
+      "source_name": "IMG_20260715_202442.jpg",
+      "source_sha256": "5d0bdc2735baa0b656948e9100eebbe3e3b478177ca7b41e1095330eaaa1da02",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202442.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.4407501697540283,
+          0.495408296585083,
+          0.3971376101175944,
+          0.36350698471069337
+        ],
+        [
+          1,
+          0.4578874588012695,
+          0.4884275674819946,
+          0.06895745595296224,
+          0.05205445289611817
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_17_IMG_20260715_202442_aug_03.jpg",
+      "label": "labels/train/src_17_IMG_20260715_202442_aug_03.txt",
+      "split": "train",
+      "kind": "aug_03",
+      "augmentation_seed": 20510,
+      "source_name": "IMG_20260715_202442.jpg",
+      "source_sha256": "5d0bdc2735baa0b656948e9100eebbe3e3b478177ca7b41e1095330eaaa1da02",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202442.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.48273088137308756,
+          0.5191543459892273,
+          0.3483745257059733,
+          0.3300551652908325
+        ],
+        [
+          1,
+          0.4766520977020264,
+          0.5052785873413086,
+          0.06269375483194987,
+          0.04547796249389648
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_17_IMG_20260715_202442_aug_04.jpg",
+      "label": "labels/train/src_17_IMG_20260715_202442_aug_04.txt",
+      "split": "train",
+      "kind": "aug_04",
+      "augmentation_seed": 20511,
+      "source_name": "IMG_20260715_202442.jpg",
+      "source_sha256": "5d0bdc2735baa0b656948e9100eebbe3e3b478177ca7b41e1095330eaaa1da02",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202442.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.4740195910135905,
+          0.5210981845855713,
+          0.33213532765706383,
+          0.3384701728820801
+        ],
+        [
+          1,
+          0.4880210876464844,
+          0.5131290197372437,
+          0.06052099863688151,
+          0.04697413444519043
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_17_IMG_20260715_202442_aug_05.jpg",
+      "label": "labels/train/src_17_IMG_20260715_202442_aug_05.txt",
+      "split": "train",
+      "kind": "aug_05",
+      "augmentation_seed": 20512,
+      "source_name": "IMG_20260715_202442.jpg",
+      "source_sha256": "5d0bdc2735baa0b656948e9100eebbe3e3b478177ca7b41e1095330eaaa1da02",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202442.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.42252558867136636,
+          0.504498302936554,
+          0.38523662885030113,
+          0.38012864589691164
+        ],
+        [
+          1,
+          0.4377456029256185,
+          0.49728333950042725,
+          0.0693078358968099,
+          0.053444719314575194
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_18_IMG_20260715_202456.jpg",
+      "label": "labels/train/src_18_IMG_20260715_202456.txt",
+      "split": "train",
+      "kind": "original",
+      "augmentation_seed": null,
+      "source_name": "IMG_20260715_202456.jpg",
+      "source_sha256": "f3855e307f34ecde38d751a37143d8c71551a9677c5a927294e6d5e677cf338f",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202456.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.45481481552124026,
+          0.577222204208374,
+          0.2814814885457357,
+          0.28333330154418945
+        ],
+        [
+          1,
+          0.4746612548828125,
+          0.5687768220901489,
+          0.05059064229329427,
+          0.03994898796081543
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_18_IMG_20260715_202456_aug_01.jpg",
+      "label": "labels/train/src_18_IMG_20260715_202456_aug_01.txt",
+      "split": "train",
+      "kind": "aug_01",
+      "augmentation_seed": 21508,
+      "source_name": "IMG_20260715_202456.jpg",
+      "source_sha256": "f3855e307f34ecde38d751a37143d8c71551a9677c5a927294e6d5e677cf338f",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202456.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.4423207759857178,
+          0.5805063486099243,
+          0.28064826329549153,
+          0.27181038856506345
+        ],
+        [
+          1,
+          0.4620516618092855,
+          0.5721778631210327,
+          0.04848566055297852,
+          0.0396334171295166
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_18_IMG_20260715_202456_aug_02.jpg",
+      "label": "labels/train/src_18_IMG_20260715_202456_aug_02.txt",
+      "split": "train",
+      "kind": "aug_02",
+      "augmentation_seed": 21509,
+      "source_name": "IMG_20260715_202456.jpg",
+      "source_sha256": "f3855e307f34ecde38d751a37143d8c71551a9677c5a927294e6d5e677cf338f",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202456.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.4910491307576497,
+          0.6076372861862183,
+          0.2435278574625651,
+          0.23668160438537597
+        ],
+        [
+          1,
+          0.4923769315083822,
+          0.60045166015625,
+          0.04270216623942057,
+          0.032320404052734376
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_18_IMG_20260715_202456_aug_03.jpg",
+      "label": "labels/train/src_18_IMG_20260715_202456_aug_03.txt",
+      "split": "train",
+      "kind": "aug_03",
+      "augmentation_seed": 21510,
+      "source_name": "IMG_20260715_202456.jpg",
+      "source_sha256": "f3855e307f34ecde38d751a37143d8c71551a9677c5a927294e6d5e677cf338f",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202456.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.4487690289815267,
+          0.5893711090087891,
+          0.25051720937093097,
+          0.24453678131103515
+        ],
+        [
+          1,
+          0.466317876180013,
+          0.5819789648056031,
+          0.04463946024576823,
+          0.03468766212463379
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_18_IMG_20260715_202456_aug_04.jpg",
+      "label": "labels/train/src_18_IMG_20260715_202456_aug_04.txt",
+      "split": "train",
+      "kind": "aug_04",
+      "augmentation_seed": 21511,
+      "source_name": "IMG_20260715_202456.jpg",
+      "source_sha256": "f3855e307f34ecde38d751a37143d8c71551a9677c5a927294e6d5e677cf338f",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202456.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.5282522837320963,
+          0.6042614936828613,
+          0.2765642801920573,
+          0.26075992584228513
+        ],
+        [
+          1,
+          0.5206342538197836,
+          0.5910245895385742,
+          0.050909837086995445,
+          0.03345575332641602
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_18_IMG_20260715_202456_aug_05.jpg",
+      "label": "labels/train/src_18_IMG_20260715_202456_aug_05.txt",
+      "split": "train",
+      "kind": "aug_05",
+      "augmentation_seed": 21512,
+      "source_name": "IMG_20260715_202456.jpg",
+      "source_sha256": "f3855e307f34ecde38d751a37143d8c71551a9677c5a927294e6d5e677cf338f",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202456.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.45168485641479494,
+          0.5962273120880127,
+          0.2739272435506185,
+          0.2698550224304199
+        ],
+        [
+          1,
+          0.46945948600769044,
+          0.5885613441467286,
+          0.04948860804239909,
+          0.03778553009033203
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_19_IMG_20260715_202457.jpg",
+      "label": "labels/train/src_19_IMG_20260715_202457.txt",
+      "split": "train",
+      "kind": "original",
+      "augmentation_seed": null,
+      "source_name": "IMG_20260715_202457.jpg",
+      "source_sha256": "19a29d8f35b66df699cf22afc012622d24a8a39dfafd00f8dad20390fd2d89a6",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202457.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.4525925954182943,
+          0.6205555677413941,
+          0.5703703562418619,
+          0.2566667079925537
+        ],
+        [
+          1,
+          0.45979995727539064,
+          0.5866413593292237,
+          0.0866549809773763,
+          0.03173494338989258
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_19_IMG_20260715_202457_aug_01.jpg",
+      "label": "labels/train/src_19_IMG_20260715_202457_aug_01.txt",
+      "split": "train",
+      "kind": "aug_01",
+      "augmentation_seed": 22508,
+      "source_name": "IMG_20260715_202457.jpg",
+      "source_sha256": "19a29d8f35b66df699cf22afc012622d24a8a39dfafd00f8dad20390fd2d89a6",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202457.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.42836794058481853,
+          0.6480061769485473,
+          0.6244009494781494,
+          0.27848305702209475
+        ],
+        [
+          1,
+          0.43235483169555666,
+          0.6091635227203369,
+          0.09539477030436198,
+          0.03470039367675781
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_19_IMG_20260715_202457_aug_02.jpg",
+      "label": "labels/train/src_19_IMG_20260715_202457_aug_02.txt",
+      "split": "train",
+      "kind": "aug_02",
+      "augmentation_seed": 22509,
+      "source_name": "IMG_20260715_202457.jpg",
+      "source_sha256": "19a29d8f35b66df699cf22afc012622d24a8a39dfafd00f8dad20390fd2d89a6",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202457.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.5076018412907918,
+          0.6696248292922974,
+          0.6012774626413981,
+          0.31562533378601076
+        ],
+        [
+          1,
+          0.4849664370218913,
+          0.625089454650879,
+          0.09773718516031901,
+          0.04176807403564453
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_19_IMG_20260715_202457_aug_03.jpg",
+      "label": "labels/train/src_19_IMG_20260715_202457_aug_03.txt",
+      "split": "train",
+      "kind": "aug_03",
+      "augmentation_seed": 22510,
+      "source_name": "IMG_20260715_202457.jpg",
+      "source_sha256": "19a29d8f35b66df699cf22afc012622d24a8a39dfafd00f8dad20390fd2d89a6",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202457.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.5222575267155966,
+          0.6194817066192627,
+          0.5385760466257731,
+          0.2829775810241699
+        ],
+        [
+          1,
+          0.5013737519582112,
+          0.579297399520874,
+          0.08863967259724935,
+          0.03742198944091797
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_19_IMG_20260715_202457_aug_04.jpg",
+      "label": "labels/train/src_19_IMG_20260715_202457_aug_04.txt",
+      "split": "train",
+      "kind": "aug_04",
+      "augmentation_seed": 22511,
+      "source_name": "IMG_20260715_202457.jpg",
+      "source_sha256": "19a29d8f35b66df699cf22afc012622d24a8a39dfafd00f8dad20390fd2d89a6",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202457.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.47288568019866944,
+          0.6480257272720337,
+          0.575639009475708,
+          0.2651724338531494
+        ],
+        [
+          1,
+          0.4679958979288737,
+          0.6122938394546509,
+          0.0902774175008138,
+          0.03409104347229004
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_19_IMG_20260715_202457_aug_05.jpg",
+      "label": "labels/train/src_19_IMG_20260715_202457_aug_05.txt",
+      "split": "train",
+      "kind": "aug_05",
+      "augmentation_seed": 22512,
+      "source_name": "IMG_20260715_202457.jpg",
+      "source_sha256": "19a29d8f35b66df699cf22afc012622d24a8a39dfafd00f8dad20390fd2d89a6",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202457.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.48837539354960124,
+          0.6543139934539794,
+          0.581604290008545,
+          0.28825807571411133
+        ],
+        [
+          1,
+          0.48738460540771483,
+          0.6129332065582276,
+          0.09081649780273438,
+          0.037371063232421876
+        ]
+      ]
+    },
+    {
+      "image": "images/test/src_20_IMG_20260715_202501.jpg",
+      "label": "labels/test/src_20_IMG_20260715_202501.txt",
+      "split": "test",
+      "kind": "original",
+      "augmentation_seed": null,
+      "source_name": "IMG_20260715_202501.jpg",
+      "source_sha256": "49146190fce8f6e02e2778df43b765dd77fad31d7b71b3324aea0966b3949c36",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202501.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.3859259128570557,
+          0.5938888788223267,
+          0.22962961196899415,
+          0.3655555248260498
+        ],
+        [
+          1,
+          0.4067906061808268,
+          0.5891947507858276,
+          0.04073321024576823,
+          0.0489469051361084
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_21_IMG_20260715_202504.jpg",
+      "label": "labels/train/src_21_IMG_20260715_202504.txt",
+      "split": "train",
+      "kind": "original",
+      "augmentation_seed": null,
+      "source_name": "IMG_20260715_202504.jpg",
+      "source_sha256": "8d95affe56e2f5425acbbb97cee5563bd125dcd14abcadace220be8fa9e0afdd",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202504.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.39565006891886395,
+          0.6874385595321655,
+          0.471757443745931,
+          0.40021615028381347
+        ],
+        [
+          1,
+          0.39565006891886395,
+          0.6874385356903077,
+          0.07428226470947266,
+          0.05954275131225586
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_21_IMG_20260715_202504_aug_01.jpg",
+      "label": "labels/train/src_21_IMG_20260715_202504_aug_01.txt",
+      "split": "train",
+      "kind": "aug_01",
+      "augmentation_seed": 24508,
+      "source_name": "IMG_20260715_202504.jpg",
+      "source_sha256": "8d95affe56e2f5425acbbb97cee5563bd125dcd14abcadace220be8fa9e0afdd",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202504.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.3864249388376872,
+          0.6638958215713501,
+          0.43834282557169596,
+          0.3693555355072021
+        ],
+        [
+          1,
+          0.38751373291015623,
+          0.663895058631897,
+          0.0688409169514974,
+          0.054985570907592776
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_21_IMG_20260715_202504_aug_02.jpg",
+      "label": "labels/train/src_21_IMG_20260715_202504_aug_02.txt",
+      "split": "train",
+      "kind": "aug_02",
+      "augmentation_seed": 24509,
+      "source_name": "IMG_20260715_202504.jpg",
+      "source_sha256": "8d95affe56e2f5425acbbb97cee5563bd125dcd14abcadace220be8fa9e0afdd",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202504.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.3792983214060465,
+          0.7259129762649537,
+          0.5075058301289876,
+          0.4041236400604248
+        ],
+        [
+          1,
+          0.37939637502034507,
+          0.7253450393676758,
+          0.07890923817952473,
+          0.060789299011230466
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_21_IMG_20260715_202504_aug_03.jpg",
+      "label": "labels/train/src_21_IMG_20260715_202504_aug_03.txt",
+      "split": "train",
+      "kind": "aug_03",
+      "augmentation_seed": 24510,
+      "source_name": "IMG_20260715_202504.jpg",
+      "source_sha256": "8d95affe56e2f5425acbbb97cee5563bd125dcd14abcadace220be8fa9e0afdd",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202504.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.42766493956247964,
+          0.7091213941574097,
+          0.45132282574971516,
+          0.41936917304992677
+        ],
+        [
+          1,
+          0.424424934387207,
+          0.71089608669281,
+          0.0729468027750651,
+          0.06116671562194824
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_21_IMG_20260715_202504_aug_04.jpg",
+      "label": "labels/train/src_21_IMG_20260715_202504_aug_04.txt",
+      "split": "train",
+      "kind": "aug_04",
+      "augmentation_seed": 24511,
+      "source_name": "IMG_20260715_202504.jpg",
+      "source_sha256": "8d95affe56e2f5425acbbb97cee5563bd125dcd14abcadace220be8fa9e0afdd",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202504.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.3952977021535238,
+          0.6965809106826782,
+          0.499980894724528,
+          0.40793395042419434
+        ],
+        [
+          1,
+          0.3959804058074951,
+          0.6955049276351929,
+          0.07755327224731445,
+          0.06153359413146973
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_21_IMG_20260715_202504_aug_05.jpg",
+      "label": "labels/train/src_21_IMG_20260715_202504_aug_05.txt",
+      "split": "train",
+      "kind": "aug_05",
+      "augmentation_seed": 24512,
+      "source_name": "IMG_20260715_202504.jpg",
+      "source_sha256": "8d95affe56e2f5425acbbb97cee5563bd125dcd14abcadace220be8fa9e0afdd",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202504.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.42533600330352783,
+          0.6797474145889282,
+          0.43606276512145997,
+          0.4236112117767334
+        ],
+        [
+          1,
+          0.423503049214681,
+          0.679209303855896,
+          0.07110341389973958,
+          0.061331987380981445
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_22_IMG_20260715_202510.jpg",
+      "label": "labels/train/src_22_IMG_20260715_202510.txt",
+      "split": "train",
+      "kind": "original",
+      "augmentation_seed": null,
+      "source_name": "IMG_20260715_202510.jpg",
+      "source_sha256": "3cf73df107770eba5bff4ae2f95b6073cad8e6615f8ad0751625020b94c424b6",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202510.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.40307977199554446,
+          0.45021054744720457,
+          0.45422685941060387,
+          0.4671000003814697
+        ],
+        [
+          1,
+          0.40307979583740233,
+          0.45021054744720457,
+          0.07786083221435547,
+          0.06653037071228027
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_22_IMG_20260715_202510_aug_01.jpg",
+      "label": "labels/train/src_22_IMG_20260715_202510_aug_01.txt",
+      "split": "train",
+      "kind": "aug_01",
+      "augmentation_seed": 25508,
+      "source_name": "IMG_20260715_202510.jpg",
+      "source_sha256": "3cf73df107770eba5bff4ae2f95b6073cad8e6615f8ad0751625020b94c424b6",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202510.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.38915151755015054,
+          0.48166569471359255,
+          0.35935819943745934,
+          0.42914011478424074
+        ],
+        [
+          1,
+          0.3885096391042074,
+          0.4820964574813843,
+          0.06444438298543294,
+          0.05962872505187988
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_22_IMG_20260715_202510_aug_02.jpg",
+      "label": "labels/train/src_22_IMG_20260715_202510_aug_02.txt",
+      "split": "train",
+      "kind": "aug_02",
+      "augmentation_seed": 25509,
+      "source_name": "IMG_20260715_202510.jpg",
+      "source_sha256": "3cf73df107770eba5bff4ae2f95b6073cad8e6615f8ad0751625020b94c424b6",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202510.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.39702027638753257,
+          0.4246677756309509,
+          0.40311317443847655,
+          0.41539928913116453
+        ],
+        [
+          1,
+          0.3983544667561849,
+          0.4240040898323059,
+          0.0689154307047526,
+          0.05947740077972412
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_22_IMG_20260715_202510_aug_03.jpg",
+      "label": "labels/train/src_22_IMG_20260715_202510_aug_03.txt",
+      "split": "train",
+      "kind": "aug_03",
+      "augmentation_seed": 25510,
+      "source_name": "IMG_20260715_202510.jpg",
+      "source_sha256": "3cf73df107770eba5bff4ae2f95b6073cad8e6615f8ad0751625020b94c424b6",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202510.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.4401092449824015,
+          0.5020385146141052,
+          0.3884508927663167,
+          0.40864613056182864
+        ],
+        [
+          1,
+          0.440366268157959,
+          0.5028857946395874,
+          0.06738630930582683,
+          0.057538175582885744
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_22_IMG_20260715_202510_aug_04.jpg",
+      "label": "labels/train/src_22_IMG_20260715_202510_aug_04.txt",
+      "split": "train",
+      "kind": "aug_04",
+      "augmentation_seed": 25511,
+      "source_name": "IMG_20260715_202510.jpg",
+      "source_sha256": "3cf73df107770eba5bff4ae2f95b6073cad8e6615f8ad0751625020b94c424b6",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202510.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.3998784780502319,
+          0.4871834754943848,
+          0.3906408150990804,
+          0.4512143135070801
+        ],
+        [
+          1,
+          0.4005616505940755,
+          0.4867780447006226,
+          0.06949113210042318,
+          0.06289763450622558
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_22_IMG_20260715_202510_aug_05.jpg",
+      "label": "labels/train/src_22_IMG_20260715_202510_aug_05.txt",
+      "split": "train",
+      "kind": "aug_05",
+      "augmentation_seed": 25512,
+      "source_name": "IMG_20260715_202510.jpg",
+      "source_sha256": "3cf73df107770eba5bff4ae2f95b6073cad8e6615f8ad0751625020b94c424b6",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_202510.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.4360090494155884,
+          0.4803213119506836,
+          0.46907331148783366,
+          0.4368247985839844
+        ],
+        [
+          1,
+          0.4366852442423503,
+          0.48025610446929934,
+          0.0779311498006185,
+          0.06344370841979981
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_23_IMG_20260715_210456.jpg",
+      "label": "labels/train/src_23_IMG_20260715_210456.txt",
+      "split": "train",
+      "kind": "original",
+      "augmentation_seed": null,
+      "source_name": "IMG_20260715_210456.jpg",
+      "source_sha256": "5acbe1019b5a904a2ebf01c297ea711098ff4886676cd4964e841ce7f5b98475",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210456.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.49619717597961427,
+          0.5020838896433513,
+          0.89041166305542,
+          0.7918602307637532
+        ],
+        [
+          1,
+          0.49619717597961427,
+          0.5020838737487793,
+          0.16945962905883788,
+          0.10693378448486328
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_23_IMG_20260715_210456_aug_01.jpg",
+      "label": "labels/train/src_23_IMG_20260715_210456_aug_01.txt",
+      "split": "train",
+      "kind": "aug_01",
+      "augmentation_seed": 26508,
+      "source_name": "IMG_20260715_210456.jpg",
+      "source_sha256": "5acbe1019b5a904a2ebf01c297ea711098ff4886676cd4964e841ce7f5b98475",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210456.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.464592470228672,
+          0.5025014440218608,
+          0.8881492346525193,
+          0.80266961256663
+        ],
+        [
+          1,
+          0.46212382316589357,
+          0.5061574935913086,
+          0.16550512313842775,
+          0.11290295918782552
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_23_IMG_20260715_210456_aug_02.jpg",
+      "label": "labels/train/src_23_IMG_20260715_210456_aug_02.txt",
+      "split": "train",
+      "kind": "aug_02",
+      "augmentation_seed": 26509,
+      "source_name": "IMG_20260715_210456.jpg",
+      "source_sha256": "5acbe1019b5a904a2ebf01c297ea711098ff4886676cd4964e841ce7f5b98475",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210456.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.4955594539642334,
+          0.5051567946871122,
+          0.9911189079284668,
+          0.9876030772924423
+        ],
+        [
+          1,
+          0.4856652855873108,
+          0.5158520221710206,
+          0.19158284664154052,
+          0.14395246505737305
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_23_IMG_20260715_210456_aug_03.jpg",
+      "label": "labels/train/src_23_IMG_20260715_210456_aug_03.txt",
+      "split": "train",
+      "kind": "aug_03",
+      "augmentation_seed": 26510,
+      "source_name": "IMG_20260715_210456.jpg",
+      "source_sha256": "5acbe1019b5a904a2ebf01c297ea711098ff4886676cd4964e841ce7f5b98475",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210456.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.5087426505982876,
+          0.5314097166061401,
+          0.9809521988034249,
+          0.8841728051503499
+        ],
+        [
+          1,
+          0.5105369567871094,
+          0.532609780629476,
+          0.18695487976074218,
+          0.12109699249267578
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_23_IMG_20260715_210456_aug_04.jpg",
+      "label": "labels/train/src_23_IMG_20260715_210456_aug_04.txt",
+      "split": "train",
+      "kind": "aug_04",
+      "augmentation_seed": 26511,
+      "source_name": "IMG_20260715_210456.jpg",
+      "source_sha256": "5acbe1019b5a904a2ebf01c297ea711098ff4886676cd4964e841ce7f5b98475",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210456.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.4790676116943359,
+          0.5084081013997396,
+          0.9581352233886719,
+          0.8776110331217448
+        ],
+        [
+          1,
+          0.4771919369697571,
+          0.5037837187449138,
+          0.18292109966278075,
+          0.11904643376668295
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_23_IMG_20260715_210456_aug_05.jpg",
+      "label": "labels/train/src_23_IMG_20260715_210456_aug_05.txt",
+      "split": "train",
+      "kind": "aug_05",
+      "augmentation_seed": 26512,
+      "source_name": "IMG_20260715_210456.jpg",
+      "source_sha256": "5acbe1019b5a904a2ebf01c297ea711098ff4886676cd4964e841ce7f5b98475",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210456.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.493881031870842,
+          0.4951864282290141,
+          0.8852186262607574,
+          0.8266451438268025
+        ],
+        [
+          1,
+          0.4998278856277466,
+          0.49473363558451333,
+          0.16643824577331542,
+          0.11535183588663737
+        ]
+      ]
+    },
+    {
+      "image": "images/val/src_24_IMG_20260715_210458.jpg",
+      "label": "labels/val/src_24_IMG_20260715_210458.txt",
+      "split": "val",
+      "kind": "original",
+      "augmentation_seed": null,
+      "source_name": "IMG_20260715_210458.jpg",
+      "source_sha256": "e891a27a8a94c25f5f91a3449a18986b32f22a39b2422f773a9825083bc0d3b4",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210458.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.42666666507720946,
+          0.514814821879069,
+          0.49555554389953616,
+          0.4577777862548828
+        ],
+        [
+          1,
+          0.4345167279243469,
+          0.5160113493601481,
+          0.09241015911102295,
+          0.06230154037475586
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_25_IMG_20260715_210515.jpg",
+      "label": "labels/train/src_25_IMG_20260715_210515.txt",
+      "split": "train",
+      "kind": "original",
+      "augmentation_seed": null,
+      "source_name": "IMG_20260715_210515.jpg",
+      "source_sha256": "3d781644f62f9fadc842a0dc4709bef0bd1d153207ec7c39694c97a87967903a",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210515.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.5214814821879069,
+          0.5194444596767426,
+          0.7200000127156575,
+          0.7522222638130188
+        ],
+        [
+          1,
+          0.5125972112019856,
+          0.5229031562805175,
+          0.1357257843017578,
+          0.10107154846191406
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_25_IMG_20260715_210515_aug_01.jpg",
+      "label": "labels/train/src_25_IMG_20260715_210515_aug_01.txt",
+      "split": "train",
+      "kind": "aug_01",
+      "augmentation_seed": 28508,
+      "source_name": "IMG_20260715_210515.jpg",
+      "source_sha256": "3d781644f62f9fadc842a0dc4709bef0bd1d153207ec7c39694c97a87967903a",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210515.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.5200690269470215,
+          0.5437126815319061,
+          0.7433406194051106,
+          0.7754679322242737
+        ],
+        [
+          1,
+          0.5119194825490315,
+          0.5518614530563355,
+          0.13806543350219727,
+          0.10662035942077637
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_25_IMG_20260715_210515_aug_02.jpg",
+      "label": "labels/train/src_25_IMG_20260715_210515_aug_02.txt",
+      "split": "train",
+      "kind": "aug_02",
+      "augmentation_seed": 28509,
+      "source_name": "IMG_20260715_210515.jpg",
+      "source_sha256": "3d781644f62f9fadc842a0dc4709bef0bd1d153207ec7c39694c97a87967903a",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210515.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.546188497543335,
+          0.48035218119621276,
+          0.6958289782206217,
+          0.734322988986969
+        ],
+        [
+          1,
+          0.5417264302571615,
+          0.4882028341293335,
+          0.13148651123046876,
+          0.09926409721374511
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_25_IMG_20260715_210515_aug_03.jpg",
+      "label": "labels/train/src_25_IMG_20260715_210515_aug_03.txt",
+      "split": "train",
+      "kind": "aug_03",
+      "augmentation_seed": 28510,
+      "source_name": "IMG_20260715_210515.jpg",
+      "source_sha256": "3d781644f62f9fadc842a0dc4709bef0bd1d153207ec7c39694c97a87967903a",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210515.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.5096038420995076,
+          0.4932241678237915,
+          0.8146995067596435,
+          0.7634765148162842
+        ],
+        [
+          1,
+          0.5004012107849121,
+          0.49376068115234373,
+          0.14664719899495443,
+          0.10689697265625
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_25_IMG_20260715_210515_aug_04.jpg",
+      "label": "labels/train/src_25_IMG_20260715_210515_aug_04.txt",
+      "split": "train",
+      "kind": "aug_04",
+      "augmentation_seed": 28511,
+      "source_name": "IMG_20260715_210515.jpg",
+      "source_sha256": "3d781644f62f9fadc842a0dc4709bef0bd1d153207ec7c39694c97a87967903a",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210515.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.548540981610616,
+          0.49597074687480924,
+          0.8598199685414633,
+          0.8369197428226471
+        ],
+        [
+          1,
+          0.5420754750569662,
+          0.49351637363433837,
+          0.15556907653808594,
+          0.1167670726776123
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_25_IMG_20260715_210515_aug_05.jpg",
+      "label": "labels/train/src_25_IMG_20260715_210515_aug_05.txt",
+      "split": "train",
+      "kind": "aug_05",
+      "augmentation_seed": 28512,
+      "source_name": "IMG_20260715_210515.jpg",
+      "source_sha256": "3d781644f62f9fadc842a0dc4709bef0bd1d153207ec7c39694c97a87967903a",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210515.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.5646997769673665,
+          0.5526382327079773,
+          0.6330146153767904,
+          0.6442285776138306
+        ],
+        [
+          1,
+          0.5545443534851074,
+          0.563353705406189,
+          0.11901696523030598,
+          0.0869478702545166
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_26_IMG_20260715_210529.jpg",
+      "label": "labels/train/src_26_IMG_20260715_210529.txt",
+      "split": "train",
+      "kind": "original",
+      "augmentation_seed": null,
+      "source_name": "IMG_20260715_210529.jpg",
+      "source_sha256": "8cbcca1a037221c153f4b6abce6c0dcebc69e1967bc245197fec9c25e9d27fc2",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210529.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.49111110270023345,
+          0.5148147900899251,
+          0.8577777564525604,
+          0.7540740331013998
+        ],
+        [
+          1,
+          0.4911111116409302,
+          0.514814805984497,
+          0.1633862018585205,
+          0.10155884424845378
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_26_IMG_20260715_210529_aug_01.jpg",
+      "label": "labels/train/src_26_IMG_20260715_210529_aug_01.txt",
+      "split": "train",
+      "kind": "aug_01",
+      "augmentation_seed": 29508,
+      "source_name": "IMG_20260715_210529.jpg",
+      "source_sha256": "8cbcca1a037221c153f4b6abce6c0dcebc69e1967bc245197fec9c25e9d27fc2",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210529.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.4581576377153397,
+          0.527472956975301,
+          0.8022045075893403,
+          0.7587301572163899
+        ],
+        [
+          1,
+          0.4597578406333923,
+          0.5264626661936442,
+          0.15123941898345947,
+          0.10689026514689128
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_26_IMG_20260715_210529_aug_02.jpg",
+      "label": "labels/train/src_26_IMG_20260715_210529_aug_02.txt",
+      "split": "train",
+      "kind": "aug_02",
+      "augmentation_seed": 29509,
+      "source_name": "IMG_20260715_210529.jpg",
+      "source_sha256": "8cbcca1a037221c153f4b6abce6c0dcebc69e1967bc245197fec9c25e9d27fc2",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210529.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.460980486869812,
+          0.5114211877187093,
+          0.8012171268463135,
+          0.7409266471862793
+        ],
+        [
+          1,
+          0.4622412443161011,
+          0.5110801696777344,
+          0.15214009284973146,
+          0.1023345947265625
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_26_IMG_20260715_210529_aug_03.jpg",
+      "label": "labels/train/src_26_IMG_20260715_210529_aug_03.txt",
+      "split": "train",
+      "kind": "aug_03",
+      "augmentation_seed": 29510,
+      "source_name": "IMG_20260715_210529.jpg",
+      "source_sha256": "8cbcca1a037221c153f4b6abce6c0dcebc69e1967bc245197fec9c25e9d27fc2",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210529.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.524755772948265,
+          0.5148080388704935,
+          0.9306176960468292,
+          0.836177659034729
+        ],
+        [
+          1,
+          0.5333236932754517,
+          0.5076473712921142,
+          0.17483458518981934,
+          0.11523199081420898
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_26_IMG_20260715_210529_aug_04.jpg",
+      "label": "labels/train/src_26_IMG_20260715_210529_aug_04.txt",
+      "split": "train",
+      "kind": "aug_04",
+      "augmentation_seed": 29511,
+      "source_name": "IMG_20260715_210529.jpg",
+      "source_sha256": "8cbcca1a037221c153f4b6abce6c0dcebc69e1967bc245197fec9c25e9d27fc2",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210529.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.4846945106983185,
+          0.5305185397466023,
+          0.808528459072113,
+          0.7469973087310791
+        ],
+        [
+          1,
+          0.49049274921417235,
+          0.5311767101287842,
+          0.15075278282165527,
+          0.10604639053344726
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_26_IMG_20260715_210529_aug_05.jpg",
+      "label": "labels/train/src_26_IMG_20260715_210529_aug_05.txt",
+      "split": "train",
+      "kind": "aug_05",
+      "augmentation_seed": 29512,
+      "source_name": "IMG_20260715_210529.jpg",
+      "source_sha256": "8cbcca1a037221c153f4b6abce6c0dcebc69e1967bc245197fec9c25e9d27fc2",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210529.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.4722999334335327,
+          0.4925747712453206,
+          0.8203308582305908,
+          0.7577075640360514
+        ],
+        [
+          1,
+          0.4677665591239929,
+          0.49407806396484377,
+          0.15471022129058837,
+          0.10597330729166667
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_27_IMG_20260715_210535.jpg",
+      "label": "labels/train/src_27_IMG_20260715_210535.txt",
+      "split": "train",
+      "kind": "original",
+      "augmentation_seed": null,
+      "source_name": "IMG_20260715_210535.jpg",
+      "source_sha256": "7cfcc86a44d849d60bc7cf0c05e8cc1fdb9ddc6e7deeb1d55447b8bc035aff58",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210535.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.5222222129503886,
+          0.48166667222976683,
+          0.9051851669947306,
+          0.6388889074325561
+        ],
+        [
+          1,
+          0.4837024688720703,
+          0.3862460613250732,
+          0.1533893585205078,
+          0.08215827941894531
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_27_IMG_20260715_210535_aug_01.jpg",
+      "label": "labels/train/src_27_IMG_20260715_210535_aug_01.txt",
+      "split": "train",
+      "kind": "aug_01",
+      "augmentation_seed": 30508,
+      "source_name": "IMG_20260715_210535.jpg",
+      "source_sha256": "7cfcc86a44d849d60bc7cf0c05e8cc1fdb9ddc6e7deeb1d55447b8bc035aff58",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210535.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.5183658361434936,
+          0.4583072543144226,
+          0.8168564319610596,
+          0.6796851396560669
+        ],
+        [
+          1,
+          0.490791114171346,
+          0.3867886185646057,
+          0.14343023300170898,
+          0.07865607738494873
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_27_IMG_20260715_210535_aug_02.jpg",
+      "label": "labels/train/src_27_IMG_20260715_210535_aug_02.txt",
+      "split": "train",
+      "kind": "aug_02",
+      "augmentation_seed": 30509,
+      "source_name": "IMG_20260715_210535.jpg",
+      "source_sha256": "7cfcc86a44d849d60bc7cf0c05e8cc1fdb9ddc6e7deeb1d55447b8bc035aff58",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210535.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.48964824676513674,
+          0.5230234563350677,
+          0.9792964935302735,
+          0.66798335313797
+        ],
+        [
+          1,
+          0.4391535441080729,
+          0.42230250835418703,
+          0.1615631103515625,
+          0.09070916175842285
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_27_IMG_20260715_210535_aug_03.jpg",
+      "label": "labels/train/src_27_IMG_20260715_210535_aug_03.txt",
+      "split": "train",
+      "kind": "aug_03",
+      "augmentation_seed": 30510,
+      "source_name": "IMG_20260715_210535.jpg",
+      "source_sha256": "7cfcc86a44d849d60bc7cf0c05e8cc1fdb9ddc6e7deeb1d55447b8bc035aff58",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210535.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.5029563397169113,
+          0.5163530349731446,
+          0.9400326788425446,
+          0.6404544830322265
+        ],
+        [
+          1,
+          0.46374826431274413,
+          0.41889832019805906,
+          0.15423437754313152,
+          0.08668332099914551
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_27_IMG_20260715_210535_aug_04.jpg",
+      "label": "labels/train/src_27_IMG_20260715_210535_aug_04.txt",
+      "split": "train",
+      "kind": "aug_04",
+      "augmentation_seed": 30511,
+      "source_name": "IMG_20260715_210535.jpg",
+      "source_sha256": "7cfcc86a44d849d60bc7cf0c05e8cc1fdb9ddc6e7deeb1d55447b8bc035aff58",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210535.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.4882228295008341,
+          0.47269816398620607,
+          0.8394659519195556,
+          0.5687583923339844
+        ],
+        [
+          1,
+          0.44689977963765465,
+          0.3882459044456482,
+          0.14140787124633789,
+          0.07357199192047119
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_27_IMG_20260715_210535_aug_05.jpg",
+      "label": "labels/train/src_27_IMG_20260715_210535_aug_05.txt",
+      "split": "train",
+      "kind": "aug_05",
+      "augmentation_seed": 30512,
+      "source_name": "IMG_20260715_210535.jpg",
+      "source_sha256": "7cfcc86a44d849d60bc7cf0c05e8cc1fdb9ddc6e7deeb1d55447b8bc035aff58",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210535.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.505397281050682,
+          0.45329228043556213,
+          0.9871221045653026,
+          0.675001323223114
+        ],
+        [
+          1,
+          0.47412239710489906,
+          0.3522608757019043,
+          0.1681058883666992,
+          0.08710947036743164
+        ]
+      ]
+    },
+    {
+      "image": "images/test/src_28_IMG_20260715_210541.jpg",
+      "label": "labels/test/src_28_IMG_20260715_210541.txt",
+      "split": "test",
+      "kind": "original",
+      "augmentation_seed": null,
+      "source_name": "IMG_20260715_210541.jpg",
+      "source_sha256": "372358881f49c00f28d11e7278b6f322bc67aa08f2f4cf908a6e1a788bc90deb",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210541.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.49851853052775064,
+          0.4555555582046509,
+          0.32740739186604817,
+          0.3666666507720947
+        ],
+        [
+          1,
+          0.4966992219289144,
+          0.4623302698135376,
+          0.061435604095458986,
+          0.05001358985900879
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_29_IMG_20260715_210545.jpg",
+      "label": "labels/train/src_29_IMG_20260715_210545.txt",
+      "split": "train",
+      "kind": "original",
+      "augmentation_seed": null,
+      "source_name": "IMG_20260715_210545.jpg",
+      "source_sha256": "78d78b0909eee5d1ad0fcbb937cf75dc71ebb2e543969250c776c0b1fbbb39e4",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210545.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.7360167821248372,
+          0.523075008392334,
+          0.46945724487304685,
+          0.4790509223937988
+        ],
+        [
+          1,
+          0.7360167821248372,
+          0.5230750322341919,
+          0.08640632629394532,
+          0.06608014106750489
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_29_IMG_20260715_210545_aug_01.jpg",
+      "label": "labels/train/src_29_IMG_20260715_210545_aug_01.txt",
+      "split": "train",
+      "kind": "aug_01",
+      "augmentation_seed": 32508,
+      "source_name": "IMG_20260715_210545.jpg",
+      "source_sha256": "78d78b0909eee5d1ad0fcbb937cf75dc71ebb2e543969250c776c0b1fbbb39e4",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210545.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.7382857799530029,
+          0.5008192896842957,
+          0.45707661310831704,
+          0.48409883975982665
+        ],
+        [
+          1,
+          0.741087532043457,
+          0.502220606803894,
+          0.08568547566731771,
+          0.06541218757629394
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_29_IMG_20260715_210545_aug_02.jpg",
+      "label": "labels/train/src_29_IMG_20260715_210545_aug_02.txt",
+      "split": "train",
+      "kind": "aug_02",
+      "augmentation_seed": 32509,
+      "source_name": "IMG_20260715_210545.jpg",
+      "source_sha256": "78d78b0909eee5d1ad0fcbb937cf75dc71ebb2e543969250c776c0b1fbbb39e4",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210545.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.7197016716003418,
+          0.5432924389839172,
+          0.4395596186319987,
+          0.4447262525558472
+        ],
+        [
+          1,
+          0.7203679402669271,
+          0.543453574180603,
+          0.08108240763346354,
+          0.06142716407775879
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_29_IMG_20260715_210545_aug_03.jpg",
+      "label": "labels/train/src_29_IMG_20260715_210545_aug_03.txt",
+      "split": "train",
+      "kind": "aug_03",
+      "augmentation_seed": 32510,
+      "source_name": "IMG_20260715_210545.jpg",
+      "source_sha256": "78d78b0909eee5d1ad0fcbb937cf75dc71ebb2e543969250c776c0b1fbbb39e4",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210545.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.7231515566507976,
+          0.54697026014328,
+          0.4669491449991862,
+          0.44443724155426023
+        ],
+        [
+          1,
+          0.7241828600565593,
+          0.5464591979980469,
+          0.082505734761556,
+          0.06349878311157227
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_29_IMG_20260715_210545_aug_04.jpg",
+      "label": "labels/train/src_29_IMG_20260715_210545_aug_04.txt",
+      "split": "train",
+      "kind": "aug_04",
+      "augmentation_seed": 32511,
+      "source_name": "IMG_20260715_210545.jpg",
+      "source_sha256": "78d78b0909eee5d1ad0fcbb937cf75dc71ebb2e543969250c776c0b1fbbb39e4",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210545.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.7170530796051026,
+          0.5740880250930787,
+          0.5638105074564616,
+          0.5228055477142334
+        ],
+        [
+          1,
+          0.7187304814656575,
+          0.5748731374740601,
+          0.09815292358398438,
+          0.07513699531555176
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_29_IMG_20260715_210545_aug_05.jpg",
+      "label": "labels/train/src_29_IMG_20260715_210545_aug_05.txt",
+      "split": "train",
+      "kind": "aug_05",
+      "augmentation_seed": 32512,
+      "source_name": "IMG_20260715_210545.jpg",
+      "source_sha256": "78d78b0909eee5d1ad0fcbb937cf75dc71ebb2e543969250c776c0b1fbbb39e4",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210545.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.700761874516805,
+          0.5502136707305908,
+          0.4635271390279134,
+          0.4639331817626953
+        ],
+        [
+          1,
+          0.6991784731547038,
+          0.551610779762268,
+          0.08398812611897787,
+          0.06475768089294434
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_30_IMG_20260715_210548.jpg",
+      "label": "labels/train/src_30_IMG_20260715_210548.txt",
+      "split": "train",
+      "kind": "original",
+      "augmentation_seed": null,
+      "source_name": "IMG_20260715_210548.jpg",
+      "source_sha256": "e6ba906ef9bf43fd0a4984aa8a300288cd7fa2a1b015a7f911fc5f32da690986",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210548.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.4259259084860484,
+          0.5055555582046509,
+          0.7807407021522522,
+          0.7044444561004639
+        ],
+        [
+          1,
+          0.442870569229126,
+          0.5243061780929565,
+          0.1362455685933431,
+          0.10089306831359864
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_30_IMG_20260715_210548_aug_01.jpg",
+      "label": "labels/train/src_30_IMG_20260715_210548_aug_01.txt",
+      "split": "train",
+      "kind": "aug_01",
+      "augmentation_seed": 33508,
+      "source_name": "IMG_20260715_210548.jpg",
+      "source_sha256": "e6ba906ef9bf43fd0a4984aa8a300288cd7fa2a1b015a7f911fc5f32da690986",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210548.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.45551754236221315,
+          0.49632073044776914,
+          0.8128603061040243,
+          0.6930524706840515
+        ],
+        [
+          1,
+          0.46674771308898927,
+          0.5171961784362793,
+          0.13649396896362304,
+          0.10302257537841797
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_30_IMG_20260715_210548_aug_02.jpg",
+      "label": "labels/train/src_30_IMG_20260715_210548_aug_02.txt",
+      "split": "train",
+      "kind": "aug_02",
+      "augmentation_seed": 33509,
+      "source_name": "IMG_20260715_210548.jpg",
+      "source_sha256": "e6ba906ef9bf43fd0a4984aa8a300288cd7fa2a1b015a7f911fc5f32da690986",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210548.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.42872586150964104,
+          0.4739319384098053,
+          0.8250871360301971,
+          0.7081366419792176
+        ],
+        [
+          1,
+          0.4481609503428141,
+          0.4936602354049683,
+          0.14212319056193035,
+          0.10184979438781738
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_30_IMG_20260715_210548_aug_03.jpg",
+      "label": "labels/train/src_30_IMG_20260715_210548_aug_03.txt",
+      "split": "train",
+      "kind": "aug_03",
+      "augmentation_seed": 33510,
+      "source_name": "IMG_20260715_210548.jpg",
+      "source_sha256": "e6ba906ef9bf43fd0a4984aa8a300288cd7fa2a1b015a7f911fc5f32da690986",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210548.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.4042241950829824,
+          0.503832072019577,
+          0.7989659825960795,
+          0.6650621056556701
+        ],
+        [
+          1,
+          0.4211096922556559,
+          0.5246835470199585,
+          0.13500973383585613,
+          0.09819607734680176
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_30_IMG_20260715_210548_aug_04.jpg",
+      "label": "labels/train/src_30_IMG_20260715_210548_aug_04.txt",
+      "split": "train",
+      "kind": "aug_04",
+      "augmentation_seed": 33511,
+      "source_name": "IMG_20260715_210548.jpg",
+      "source_sha256": "e6ba906ef9bf43fd0a4984aa8a300288cd7fa2a1b015a7f911fc5f32da690986",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210548.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.4236426909764608,
+          0.5300806999206543,
+          0.8011985301971436,
+          0.6987569808959961
+        ],
+        [
+          1,
+          0.4441147486368815,
+          0.5432913780212403,
+          0.13884092966715494,
+          0.10034303665161133
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_30_IMG_20260715_210548_aug_05.jpg",
+      "label": "labels/train/src_30_IMG_20260715_210548_aug_05.txt",
+      "split": "train",
+      "kind": "aug_05",
+      "augmentation_seed": 33512,
+      "source_name": "IMG_20260715_210548.jpg",
+      "source_sha256": "e6ba906ef9bf43fd0a4984aa8a300288cd7fa2a1b015a7f911fc5f32da690986",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210548.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.4127523978551229,
+          0.504667592048645,
+          0.7286772569020589,
+          0.6584638118743896
+        ],
+        [
+          1,
+          0.42221570014953613,
+          0.5240320682525634,
+          0.12766853968302408,
+          0.09451799392700196
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_31_IMG_20260715_210550.jpg",
+      "label": "labels/train/src_31_IMG_20260715_210550.txt",
+      "split": "train",
+      "kind": "original",
+      "augmentation_seed": null,
+      "source_name": "IMG_20260715_210550.jpg",
+      "source_sha256": "db14ddede7264ed7d4c1fbd36785efdec27bff52720b06dc2b61d7123ed6fdf3",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210550.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.5422222296396891,
+          0.5061111092567444,
+          0.746666685740153,
+          0.5811111211776734
+        ],
+        [
+          1,
+          0.5493676821390788,
+          0.5103067874908447,
+          0.11890811920166015,
+          0.09017972946166992
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_31_IMG_20260715_210550_aug_01.jpg",
+      "label": "labels/train/src_31_IMG_20260715_210550_aug_01.txt",
+      "split": "train",
+      "kind": "aug_01",
+      "augmentation_seed": 34508,
+      "source_name": "IMG_20260715_210550.jpg",
+      "source_sha256": "db14ddede7264ed7d4c1fbd36785efdec27bff52720b06dc2b61d7123ed6fdf3",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210550.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.5220116217931111,
+          0.4911802113056183,
+          0.7739443620045979,
+          0.5989672064781189
+        ],
+        [
+          1,
+          0.5308286825815837,
+          0.49432637691497805,
+          0.12311792373657227,
+          0.09327788352966308
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_31_IMG_20260715_210550_aug_02.jpg",
+      "label": "labels/train/src_31_IMG_20260715_210550_aug_02.txt",
+      "split": "train",
+      "kind": "aug_02",
+      "augmentation_seed": 34509,
+      "source_name": "IMG_20260715_210550.jpg",
+      "source_sha256": "db14ddede7264ed7d4c1fbd36785efdec27bff52720b06dc2b61d7123ed6fdf3",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210550.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.5438554604848226,
+          0.47637333869934084,
+          0.7051319440205892,
+          0.5040452957153321
+        ],
+        [
+          1,
+          0.5529529253641764,
+          0.4805114269256592,
+          0.10834293365478516,
+          0.0807560920715332
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_31_IMG_20260715_210550_aug_03.jpg",
+      "label": "labels/train/src_31_IMG_20260715_210550_aug_03.txt",
+      "split": "train",
+      "kind": "aug_03",
+      "augmentation_seed": 34510,
+      "source_name": "IMG_20260715_210550.jpg",
+      "source_sha256": "db14ddede7264ed7d4c1fbd36785efdec27bff52720b06dc2b61d7123ed6fdf3",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210550.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.5528070370356242,
+          0.5403931498527527,
+          0.6763777573903401,
+          0.522378945350647
+        ],
+        [
+          1,
+          0.5624462445576985,
+          0.5458632707595825,
+          0.10627269744873047,
+          0.08221879005432128
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_31_IMG_20260715_210550_aug_04.jpg",
+      "label": "labels/train/src_31_IMG_20260715_210550_aug_04.txt",
+      "split": "train",
+      "kind": "aug_04",
+      "augmentation_seed": 34511,
+      "source_name": "IMG_20260715_210550.jpg",
+      "source_sha256": "db14ddede7264ed7d4c1fbd36785efdec27bff52720b06dc2b61d7123ed6fdf3",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210550.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.5351351579030355,
+          0.4891121447086334,
+          0.7142748196919759,
+          0.5795686602592468
+        ],
+        [
+          1,
+          0.5398079713185628,
+          0.4929654598236084,
+          0.11524693171183269,
+          0.0887984275817871
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_31_IMG_20260715_210550_aug_05.jpg",
+      "label": "labels/train/src_31_IMG_20260715_210550_aug_05.txt",
+      "split": "train",
+      "kind": "aug_05",
+      "augmentation_seed": 34512,
+      "source_name": "IMG_20260715_210550.jpg",
+      "source_sha256": "db14ddede7264ed7d4c1fbd36785efdec27bff52720b06dc2b61d7123ed6fdf3",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210550.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.5647987604141236,
+          0.49546453952789304,
+          0.7046130657196045,
+          0.5910954952239991
+        ],
+        [
+          1,
+          0.5752428054809571,
+          0.503076720237732,
+          0.11672808329264323,
+          0.08827118873596192
+        ]
+      ]
+    },
+    {
+      "image": "images/test/src_32_IMG_20260715_210555.jpg",
+      "label": "labels/test/src_32_IMG_20260715_210555.txt",
+      "split": "test",
+      "kind": "original",
+      "augmentation_seed": null,
+      "source_name": "IMG_20260715_210555.jpg",
+      "source_sha256": "c07c4255060c67bb4c6d06e4c831199c49d81d1fdd14349c7bddcfcba55fce49",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\IMG_20260715_210555.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.4155555486679077,
+          0.7094444751739502,
+          0.4607407093048096,
+          0.4011111259460449
+        ],
+        [
+          1,
+          0.44585903485616046,
+          0.6713730335235596,
+          0.08121220270792644,
+          0.05580778121948242
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_33_附件_04.jpg",
+      "label": "labels/train/src_33_附件_04.txt",
+      "split": "train",
+      "kind": "original",
+      "augmentation_seed": null,
+      "source_name": "附件_04.jpg",
+      "source_sha256": "215b62ca335888f3f94e1767e12331f8a4f34a90872a66c6b779786fbab6ac31",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\附件_04.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.5325925906499227,
+          0.5438889026641845,
+          0.819259246190389,
+          0.8588889122009278
+        ],
+        [
+          1,
+          0.4952995459238688,
+          0.5223528861999511,
+          0.15044018427530925,
+          0.1186936378479004
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_33_附件_04_aug_01.jpg",
+      "label": "labels/train/src_33_附件_04_aug_01.txt",
+      "split": "train",
+      "kind": "aug_01",
+      "augmentation_seed": 36508,
+      "source_name": "附件_04.jpg",
+      "source_sha256": "215b62ca335888f3f94e1767e12331f8a4f34a90872a66c6b779786fbab6ac31",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\附件_04.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.5352995912233989,
+          0.5449984490871429,
+          0.9273174842198689,
+          0.9084406018257141
+        ],
+        [
+          1,
+          0.506940491994222,
+          0.5479912519454956,
+          0.169307009379069,
+          0.13866086006164552
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_33_附件_04_aug_02.jpg",
+      "label": "labels/train/src_33_附件_04_aug_02.txt",
+      "split": "train",
+      "kind": "aug_02",
+      "augmentation_seed": 36509,
+      "source_name": "附件_04.jpg",
+      "source_sha256": "215b62ca335888f3f94e1767e12331f8a4f34a90872a66c6b779786fbab6ac31",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\附件_04.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.5278769334157308,
+          0.5407631397247314,
+          0.6998144467671712,
+          0.7667853355407714
+        ],
+        [
+          1,
+          0.5078960577646892,
+          0.5513379335403442,
+          0.13141323725382487,
+          0.09605584144592286
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_33_附件_04_aug_03.jpg",
+      "label": "labels/train/src_33_附件_04_aug_03.txt",
+      "split": "train",
+      "kind": "aug_03",
+      "augmentation_seed": 36510,
+      "source_name": "附件_04.jpg",
+      "source_sha256": "215b62ca335888f3f94e1767e12331f8a4f34a90872a66c6b779786fbab6ac31",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\附件_04.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.537871511777242,
+          0.5548487544059754,
+          0.7722992738087971,
+          0.8887399911880494
+        ],
+        [
+          1,
+          0.497598934173584,
+          0.5575423240661621,
+          0.14420464833577473,
+          0.11585893630981445
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_33_附件_04_aug_04.jpg",
+      "label": "labels/train/src_33_附件_04_aug_04.txt",
+      "split": "train",
+      "kind": "aug_04",
+      "augmentation_seed": 36511,
+      "source_name": "附件_04.jpg",
+      "source_sha256": "215b62ca335888f3f94e1767e12331f8a4f34a90872a66c6b779786fbab6ac31",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\附件_04.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.5188728749752045,
+          0.5198671355843544,
+          0.9601709167162578,
+          0.9431714981794357
+        ],
+        [
+          1,
+          0.4856323083241781,
+          0.5027987003326416,
+          0.17353874842325848,
+          0.13578338623046876
+        ]
+      ]
+    },
+    {
+      "image": "images/train/src_33_附件_04_aug_05.jpg",
+      "label": "labels/train/src_33_附件_04_aug_05.txt",
+      "split": "train",
+      "kind": "aug_05",
+      "augmentation_seed": 36512,
+      "source_name": "附件_04.jpg",
+      "source_sha256": "215b62ca335888f3f94e1767e12331f8a4f34a90872a66c6b779786fbab6ac31",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\附件_04.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.5224164048830668,
+          0.562027907371521,
+          0.8164249976476033,
+          0.8585110187530518
+        ],
+        [
+          1,
+          0.49451241493225095,
+          0.5397951126098632,
+          0.14994738896687826,
+          0.1185495376586914
+        ]
+      ]
+    },
+    {
+      "image": "images/val/src_34_附件_05.jpg",
+      "label": "labels/val/src_34_附件_05.txt",
+      "split": "val",
+      "kind": "original",
+      "augmentation_seed": null,
+      "source_name": "附件_05.jpg",
+      "source_sha256": "b6d0aeec2b90bdd206611f6d7c470a5396e1affc87696ff1cc54dcff77cc49dc",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\附件_05.jpg",
+      "annotation_method": "reviewed_v1_boxes",
+      "boxes": [
+        [
+          0,
+          0.5066666722297668,
+          0.6444444338480632,
+          0.4799999952316284,
+          0.63407408396403
+        ],
+        [
+          1,
+          0.5066666603088379,
+          0.6444444338480632,
+          0.09142856597900391,
+          0.08539714813232421
+        ]
+      ]
+    },
+    {
+      "image": "images/test/src_35_附件_06.jpg",
+      "label": "labels/test/src_35_附件_06.txt",
+      "split": "test",
+      "kind": "original",
+      "augmentation_seed": null,
+      "source_name": "附件_06.jpg",
+      "source_sha256": "40cb006415acc5803b7a66d6a1dba4b847d05c519798db2cbcabd7f2cd2a4ec5",
+      "source_path": "D:\\work\\MATCH\\control-car\\k230\\靶子图片\\附件_06.jpg",
+      "annotation_method": "opencv_detector",
+      "boxes": [
+        [
+          0,
+          0.48888891537984214,
+          0.5077777981758118,
+          0.4000000317891439,
+          0.591111159324646
+        ],
+        [
+          1,
+          0.4394097328186035,
+          0.49031050205230714,
+          0.06678682963053385,
+          0.08468880653381347
+        ]
+      ]
+    }
+  ]
+}

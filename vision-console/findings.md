@@ -1,0 +1,23 @@
+# Vision Console 审查发现
+
+- 目录已包含可运行 Gateway、静态前端、测试与运行文档；最初“只有规划文档”的状态已结束。
+- K230 实机接口已验证：`/stream.mjpg`、`/snapshot.jpg`、`/stats.json`，ADB 可转发 `tcp:8081`。
+- K230 旧 vvcam 必须保持 OpenCV 自动采集属性；显式设置宽高/FPS/buffer 可能卡死 ISP。
+- 原计划把目标架构误写成当前能力：`/api/v1/health`、多 view、同步 snapshot、SSE 和配置写接口目前都不存在，不能据此直接实现 Gateway。
+- 原计划的 OV5647、1920x1080@15 基线与实机不符；当前卡为 GC2093，OpenCV 自动协商的可靠输出为 640x480。
+- 修订方向：第一阶段 Gateway 适配现有三个旧接口并提供规范化 `/api/v1/*`；多 view 只有在板端增量接口完成且实测不破坏 ISP/检测帧率后才开放。
+- 用户指定实现位置为 `control-car/docs/vision-console`，因此 MVP 代码放在本目录内，避免在仓库另建顶层应用目录。
+- 工作树有大量用户既有修改与删除，全部视为用户内容；本任务只触碰 `docs/vision-console` 与必要的 `k230` 集成面。
+- 本机 Python 3.12 已具备 FastAPI、Uvicorn、HTTPX、pytest、coverage 和 Playwright，可按原计划实现而无需新增依赖。
+- 2026-07-15 本轮 `adb devices` 暂未列出设备；这是 USB/ADB 可见性状态，不等同于摄像头硬件故障。
+- ADB 重启后设备 `0123456789ABCDEF` 成功上线，实机确认 `/dev/video1`、GC2093 和正确 XML；`camera_probe.py --warmup-frames 12` 成功读取 640×480 帧，均值亮度 86.16。
+- 板端 sshd 已监听 22，但没有局域网 IPv4，只有 loopback；可通过 ADB `tcp:10022 -> tcp:22` 建立 SSH。已追加本机 `id_ed25519.pub`，并实测 `SSH_OK`。
+- ADB 远端 shell 不可靠地保留后台 Python 进程；持续运行应由 SSH 会话启动，视频可再用 SSH `-L` 隧道转发。
+- 新增的 `CLAUDE_UI_GENERAL_GUIDE.md` / `PROJECT_UI_REFERENCE.md` 要求前端收紧营销式顶栏、以视频为主角、普通卡片去阴影、补完整状态/可访问性/诊断抽屉。
+- 实测纯采集 640×480 为 30.29–30.30 FPS；旧串行 `fps` 是整条循环速度，不是真实摄像头或网页画面帧率。契约已拆为 `capture_fps`、`detect_fps`、`preview_fps`。
+- 当前 Debian `os.cpu_count()==1`，但 K230 物理上是 CPU0 0.8GHz + CPU1 1.6GHz 异构双核；CanMV `mpp.pm` 不能直接当作 Debian API，需以 Linux online CPU/affinity 为准。
+- Gateway StreamHub 对同一 view 只建一条 K230 上游 MJPEG，按完整 multipart part fan-out；每客户端队列有界，慢客户端丢旧帧。
+- SSE 必须以最新历史 event 为首连 cursor，否则倒序历史会导致循环重放和前端请求风暴。
+- 最终单核策略：摄像头/检测/预览三线程加 latest-frame 覆盖；检测预算 6 FPS 让 capture/preview 恢复约 30 FPS。真实 MJPEG 5 秒 151 帧。
+- 预览采用 480 宽、JPEG Q70、INTER_LINEAR；板端静态编码基准约 61.77/s，原生 640 约 43.51/s，INTER_AREA 明显更慢而弃用。
+- detect_size 320/360 在板端均为 43/44，400 为 44/44；稳定性优先，默认继续 400。

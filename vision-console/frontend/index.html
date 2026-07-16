@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f6f3ed">
+  <title>K230 视觉控制台</title>
+  <link rel="stylesheet" href="/static/styles.css?v=20260716-2">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳到主要内容</a>
+
+  <header class="app-bar">
+    <div class="app-bar__inner">
+      <div class="brand" aria-label="K230 视觉控制台">
+        <span class="brand__mark" aria-hidden="true">K</span>
+        <div class="brand__copy">
+          <h1>K230 视觉控制台</h1>
+          <p>Control Car · 本地视觉工作台</p>
+        </div>
+      </div>
+
+      <div class="app-context" aria-label="当前设备">
+        <span class="device-chip">K230-01</span>
+        <span class="device-chip muted">640×480 · 4:3</span>
+        <span id="header-connection" class="status-pill connecting">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>正在连接</span>
+        </span>
+      </div>
+
+      <div class="app-actions" aria-label="全局操作">
+        <button id="capture" class="button primary" type="button">保存关键帧</button>
+        <details id="app-menu" class="menu">
+          <summary class="icon-button" aria-label="打开更多操作" title="更多操作">
+            <span aria-hidden="true">•••</span>
+          </summary>
+          <div class="menu-popover menu-popover--right">
+            <button id="reconnect" type="button">重新连接</button>
+            <button id="open-diagnostics" type="button">连接与性能诊断</button>
+            <hr>
+            <button id="reset-layout" type="button">恢复默认布局</button>
+          </div>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="page-shell">
+    <section id="connection" class="status-summary connecting" aria-live="polite" aria-atomic="true">
+      <div class="status-summary__message">
+        <span class="status-symbol" aria-hidden="true"></span>
+        <div>
+          <strong id="connection-title">正在连接 K230</strong>
+          <span id="connection-detail">正在检查本地隧道和板端服务</span>
+        </div>
+      </div>
+      <dl class="status-metrics" aria-label="实时状态摘要">
+        <div>
+          <dt>识别</dt>
+          <dd id="detect-state">等待状态</dd>
+        </div>
+        <div>
+          <dt>检测速度</dt>
+          <dd id="detect-fps" class="mono">—</dd>
+        </div>
+        <div>
+          <dt>帧龄</dt>
+          <dd id="frame-age" class="mono">—</dd>
+        </div>
+        <div>
+          <dt>目标误差</dt>
+          <dd id="target-error" class="mono">—</dd>
+        </div>
+      </dl>
+      <button id="reconnect-inline" class="button compact" type="button" hidden>重新连接</button>
+    </section>
+
+    <section id="system-notice" class="notice" role="alert" hidden>
+      <div class="notice__icon" aria-hidden="true">!</div>
+      <div class="notice__body">
+        <strong id="notice-title">连接异常</strong>
+        <p id="notice-detail"></p>
+        <p id="notice-meta" class="notice__meta mono"></p>
+      </div>
+      <div class="notice__actions">
+        <button id="notice-retry" class="button compact" type="button">重新连接</button>
+        <button id="notice-diagnostics" class="button compact quiet" type="button">查看诊断</button>
+      </div>
+    </section>
+
+    <section class="workspace" aria-labelledby="views-title">
+      <header class="section-header">
+        <div>
+          <h2 id="views-title">实时画面</h2>
+          <p>每张卡片可独立选择画面；摄像头真实输出保持 640×480、4:3，每行最多两个。</p>
+        </div>
+        <div class="section-actions">
+          <span id="layout-version" class="meta mono">布局版本 —</span>
+          <button id="add-card-secondary" class="button compact secondary" type="button">添加画面</button>
+        </div>
+      </header>
+
+      <div id="view-capability" class="capability-note" hidden>
+        <span aria-hidden="true">i</span>
+        <p id="view-capability-text"></p>
+      </div>
+
+      <section id="operation-notice" class="notice notice--operation" role="alert" hidden>
+        <div class="notice__icon" aria-hidden="true">!</div>
+        <div class="notice__body">
+          <strong id="operation-title">操作未完成</strong>
+          <p id="operation-detail"></p>
+          <p id="operation-meta" class="notice__meta mono"></p>
+        </div>
+        <button id="dismiss-operation-notice" class="icon-button" type="button" aria-label="关闭操作错误">×</button>
+      </section>
+
+      <div id="video-grid" class="video-grid" aria-label="可组合实时画面"></div>
+    </section>
+
+    <section class="lower-grid" aria-label="复盘与审计">
+      <article class="panel panel--keyframes">
+        <header class="panel-header">
+          <div>
+            <h2>关键帧</h2>
+            <p>保存人工触发或状态变化时的画面和上下文，供复盘与 Agent 分析。</p>
+          </div>
+          <button id="refresh-keyframes" class="icon-button" type="button" aria-label="刷新关键帧" title="刷新关键帧">↻</button>
+        </header>
+        <div id="keyframes" class="timeline empty-state">
+          <strong>还没有关键帧</strong>
+          <span>手动保存画面，或等待目标锁定变化后，记录会显示在这里。</span>
+        </div>
+      </article>
+
+      <article class="panel panel--events">
+        <header class="panel-header">
+          <div>
+            <h2>事件与操作记录</h2>
+            <p>展示 System、Human 和 Agent 的可审计执行摘要。</p>
+          </div>
+          <div class="panel-tools">
+            <label class="compact-field">
+              <span class="sr-only">筛选事件</span>
+              <select id="event-filter" aria-label="筛选事件">
+                <option value="all">全部</option>
+                <option value="system">系统</option>
+                <option value="human">Human</option>
+                <option value="agent">Agent</option>
+                <option value="error">错误</option>
+              </select>
+            </label>
+            <button id="refresh-events" class="icon-button" type="button" aria-label="刷新事件" title="刷新事件">↻</button>
+          </div>
+        </header>
+        <div id="events" class="timeline empty-state">
+          <strong>暂无操作记录</strong>
+          <span>布局、关键帧和连接变化会记录在这里。</span>
+        </div>
+      </article>
+    </section>
+
+    <footer class="page-footer">
+      <span>网页只连接本地 Gateway；关闭页面不会停止 K230 识别或 K230→MSPM0 控制链路。</span>
+      <button id="footer-diagnostics" class="text-button" type="button">查看运行详情</button>
+    </footer>
+  </main>
+
+  <dialog id="diagnostics-dialog" class="dialog dialog--wide" aria-labelledby="diagnostics-title">
+    <form method="dialog" class="dialog__surface">
+      <header class="dialog__header">
+        <div>
+          <h2 id="diagnostics-title">连接与性能诊断</h2>
+          <p>查看 Gateway、K230、画面能力和当前布局的只读信息。</p>
+        </div>
+        <button class="icon-button dialog-close" value="close" aria-label="关闭诊断">×</button>
+      </header>
+      <div class="dialog__body">
+        <dl id="diagnostics-metrics" class="diagnostics-grid"></dl>
+        <section class="raw-data">
+          <div class="raw-data__header">
+            <h3>规范化状态</h3>
+            <button id="copy-diagnostics" class="text-button" type="button">复制 JSON</button>
+          </div>
+          <pre id="diagnostics-json" tabindex="0">正在读取…</pre>
+        </section>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="keyframe-dialog" class="dialog dialog--wide" aria-labelledby="keyframe-title">
+    <form method="dialog" class="dialog__surface">
+      <header class="dialog__header">
+        <div>
+          <h2 id="keyframe-title">关键帧详情</h2>
+          <p id="keyframe-subtitle"></p>
+        </div>
+        <button class="icon-button dialog-close" value="close" aria-label="关闭关键帧详情">×</button>
+      </header>
+      <div id="keyframe-detail" class="dialog__body"></div>
+    </form>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <template id="card-template">
+    <article class="video-card">
+      <header class="card-header">
+        <div class="card-heading">
+          <div class="card-title-row">
+            <label class="view-control">
+              <span class="sr-only">选择画面</span>
+              <select class="view-select" aria-label="选择画面"></select>
+            </label>
+            <span class="availability-badge">检查中</span>
+          </div>
+          <p class="view-description">正在读取画面能力…</p>
+        </div>
+        <div class="card-actions">
+          <button class="icon-button pause" type="button" aria-label="暂停显示" title="暂停显示">
+            <span aria-hidden="true">Ⅱ</span>
+          </button>
+          <button class="icon-button expand" type="button" aria-label="占满整行" title="占满整行">
+            <span aria-hidden="true">↔</span>
+          </button>
+          <details class="menu card-menu">
+            <summary class="icon-button" aria-label="打开画面菜单" title="更多画面操作">
+              <span aria-hidden="true">•••</span>
+            </summary>
+            <div class="menu-popover menu-popover--right">
+              <button class="save-frame-menu" type="button">保存此帧</button>
+              <button class="move-earlier" type="button">向前移动</button>
+              <button class="move-later" type="button">向后移动</button>
+              <hr>
+              <button class="close danger-text" type="button" aria-label="关闭画面">关闭画面</button>
+            </div>
+          </details>
+        </div>
+      </header>
+
+      <div class="frame-wrap">
+        <img class="stream" width="640" height="480" alt="K230 640×480 实时画面">
+        <div class="frame-state">
+          <strong>等待第一帧</strong>
+          <span>板端服务已连接，正在等待摄像头输出</span>
+          <button class="button compact frame-retry" type="button" hidden>重新连接画面</button>
+        </div>
+        <div class="switching-indicator" hidden>正在切换画面…</div>
+        <div class="stale-indicator" hidden>这不是最新画面</div>
+      </div>
+
+      <footer class="card-footer">
+        <div class="card-telemetry">
+          <span class="frame-meta mono">640×480 · 等待状态</span>
+          <span class="detection-meta">识别状态正在读取</span>
+        </div>
+        <button class="text-button save-frame" type="button">保存此帧</button>
+      </footer>
+    </article>
+  </template>
+
+  <template id="copy-catalog">
+    <span>当前未识别到目标</span>
+    <span>摄像头没有新画面</span>
+    <span>目标已锁定</span>
+    <span>已发现候选目标</span>
+    <span>这不是最新画面</span>
+  </template>
+
+  <script src="/static/app.js?v=20260716-4" defer></script>
+</body>
+</html>

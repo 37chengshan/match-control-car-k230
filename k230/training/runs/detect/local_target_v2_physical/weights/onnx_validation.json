@@ -1,0 +1,26 @@
+{
+  "onnx": "D:\\work\\MATCH\\control-car\\vision-yolo\\runs\\detect\\local_target_v2_physical\\weights\\best.onnx",
+  "bytes": 10468297,
+  "requested_opset": 12,
+  "actual_opsets": {
+    "ai.onnx": 12
+  },
+  "legacy_torch_exporter": true,
+  "input_name": "images",
+  "input_shape": [
+    1,
+    3,
+    416,
+    416
+  ],
+  "input_type": "tensor(float)",
+  "output_shapes": [
+    [
+      1,
+      6,
+      3549
+    ]
+  ],
+  "onnx_checker": "passed",
+  "onnxruntime_inference": "passed"
+}

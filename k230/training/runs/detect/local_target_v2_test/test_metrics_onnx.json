@@ -1,0 +1,382 @@
+{
+  "weights": "D:\\work\\MATCH\\control-car\\vision-yolo\\runs\\detect\\local_target_v2_physical\\weights\\best.onnx",
+  "data": "D:\\work\\MATCH\\control-car\\vision-yolo\\data\\local_target_v2.yaml",
+  "split": "test",
+  "imgsz": 416,
+  "images": 6,
+  "instances": 12,
+  "aggregate": {
+    "metrics/precision(B)": 0.8121997678400289,
+    "metrics/recall(B)": 1.0,
+    "metrics/mAP50(B)": 0.9367500000000001,
+    "metrics/mAP50-95(B)": 0.5468245170940171,
+    "fitness": 0.5858170653846154
+  },
+  "per_class": {
+    "target_paper": {
+      "precision": 0.8842472577699578,
+      "recall": 1.0,
+      "mAP50": 0.995,
+      "mAP50_95": 0.7074577777777777
+    },
+    "target_center": {
+      "precision": 0.7401522779101,
+      "recall": 1.0,
+      "mAP50": 0.8785000000000002,
+      "mAP50_95": 0.3861912564102565
+    }
+  },
+  "per_image_predictions_at_conf_0.05": [
+    {
+      "image": "src_11_IMG_20260715_202354.jpg",
+      "raw_detections": [
+        {
+          "class_id": 0,
+          "class_name": "target_paper",
+          "confidence": 0.8958480358123779,
+          "xyxy": [
+            202.8138427734375,
+            350.8980712890625,
+            756.830322265625,
+            1084.5382080078125
+          ]
+        },
+        {
+          "class_id": 1,
+          "class_name": "target_center",
+          "confidence": 0.5555699467658997,
+          "xyxy": [
+            416.5672912597656,
+            636.2584838867188,
+            515.49560546875,
+            743.2606201171875
+          ]
+        }
+      ],
+      "geometry_filtered": [
+        {
+          "class_id": 0,
+          "class_name": "target_paper",
+          "confidence": 0.8958480358123779,
+          "xyxy": [
+            202.8138427734375,
+            350.8980712890625,
+            756.830322265625,
+            1084.5382080078125
+          ]
+        },
+        {
+          "class_id": 1,
+          "class_name": "target_center",
+          "confidence": 0.5555699467658997,
+          "xyxy": [
+            416.5672912597656,
+            636.2584838867188,
+            515.49560546875,
+            743.2606201171875
+          ]
+        }
+      ]
+    },
+    {
+      "image": "src_13_IMG_20260715_202412.jpg",
+      "raw_detections": [
+        {
+          "class_id": 0,
+          "class_name": "target_paper",
+          "confidence": 0.8957105278968811,
+          "xyxy": [
+            187.31417846679688,
+            404.3209228515625,
+            552.2213134765625,
+            887.7676391601562
+          ]
+        },
+        {
+          "class_id": 1,
+          "class_name": "target_center",
+          "confidence": 0.806729793548584,
+          "xyxy": [
+            375.9504699707031,
+            615.0173950195312,
+            435.7898254394531,
+            681.2427978515625
+          ]
+        }
+      ],
+      "geometry_filtered": [
+        {
+          "class_id": 0,
+          "class_name": "target_paper",
+          "confidence": 0.8957105278968811,
+          "xyxy": [
+            187.31417846679688,
+            404.3209228515625,
+            552.2213134765625,
+            887.7676391601562
+          ]
+        },
+        {
+          "class_id": 1,
+          "class_name": "target_center",
+          "confidence": 0.806729793548584,
+          "xyxy": [
+            375.9504699707031,
+            615.0173950195312,
+            435.7898254394531,
+            681.2427978515625
+          ]
+        }
+      ]
+    },
+    {
+      "image": "src_20_IMG_20260715_202501.jpg",
+      "raw_detections": [
+        {
+          "class_id": 0,
+          "class_name": "target_paper",
+          "confidence": 0.8088403344154358,
+          "xyxy": [
+            235.06883239746094,
+            500.12884521484375,
+            493.32269287109375,
+            1025.141845703125
+          ]
+        },
+        {
+          "class_id": 1,
+          "class_name": "target_center",
+          "confidence": 0.7406692504882812,
+          "xyxy": [
+            356.7526550292969,
+            736.9910888671875,
+            405.4294128417969,
+            802.2647094726562
+          ]
+        },
+        {
+          "class_id": 1,
+          "class_name": "target_center",
+          "confidence": 0.49377045035362244,
+          "xyxy": [
+            356.36907958984375,
+            752.42724609375,
+            405.9382629394531,
+            817.40869140625
+          ]
+        },
+        {
+          "class_id": 1,
+          "class_name": "target_center",
+          "confidence": 0.2412017285823822,
+          "xyxy": [
+            361.4455261230469,
+            724.3074340820312,
+            406.93756103515625,
+            797.8070068359375
+          ]
+        }
+      ],
+      "geometry_filtered": [
+        {
+          "class_id": 0,
+          "class_name": "target_paper",
+          "confidence": 0.8088403344154358,
+          "xyxy": [
+            235.06883239746094,
+            500.12884521484375,
+            493.32269287109375,
+            1025.141845703125
+          ]
+        },
+        {
+          "class_id": 1,
+          "class_name": "target_center",
+          "confidence": 0.7406692504882812,
+          "xyxy": [
+            356.7526550292969,
+            736.9910888671875,
+            405.4294128417969,
+            802.2647094726562
+          ]
+        }
+      ]
+    },
+    {
+      "image": "src_28_IMG_20260715_210541.jpg",
+      "raw_detections": [
+        {
+          "class_id": 0,
+          "class_name": "target_paper",
+          "confidence": 0.9016313552856445,
+          "xyxy": [
+            300.5096130371094,
+            339.75250244140625,
+            650.1492309570312,
+            832.9207153320312
+          ]
+        },
+        {
+          "class_id": 1,
+          "class_name": "target_center",
+          "confidence": 0.7886240482330322,
+          "xyxy": [
+            443.9501037597656,
+            553.663330078125,
+            512.0509033203125,
+            620.617431640625
+          ]
+        }
+      ],
+      "geometry_filtered": [
+        {
+          "class_id": 0,
+          "class_name": "target_paper",
+          "confidence": 0.9016313552856445,
+          "xyxy": [
+            300.5096130371094,
+            339.75250244140625,
+            650.1492309570312,
+            832.9207153320312
+          ]
+        },
+        {
+          "class_id": 1,
+          "class_name": "target_center",
+          "confidence": 0.7886240482330322,
+          "xyxy": [
+            443.9501037597656,
+            553.663330078125,
+            512.0509033203125,
+            620.617431640625
+          ]
+        }
+      ]
+    },
+    {
+      "image": "src_32_IMG_20260715_210555.jpg",
+      "raw_detections": [
+        {
+          "class_id": 0,
+          "class_name": "target_paper",
+          "confidence": 0.8941836357116699,
+          "xyxy": [
+            189.30345153808594,
+            636.9588012695312,
+            630.897705078125,
+            1154.4674072265625
+          ]
+        },
+        {
+          "class_id": 1,
+          "class_name": "target_center",
+          "confidence": 0.1857803761959076,
+          "xyxy": [
+            391.7201843261719,
+            823.47900390625,
+            463.77020263671875,
+            900.5936889648438
+          ]
+        },
+        {
+          "class_id": 1,
+          "class_name": "target_center",
+          "confidence": 0.12991976737976074,
+          "xyxy": [
+            389.5475158691406,
+            845.4798583984375,
+            463.83837890625,
+            919.1198120117188
+          ]
+        },
+        {
+          "class_id": 1,
+          "class_name": "target_center",
+          "confidence": 0.05609196424484253,
+          "xyxy": [
+            388.01947021484375,
+            803.4236450195312,
+            464.9806823730469,
+            865.6597900390625
+          ]
+        }
+      ],
+      "geometry_filtered": [
+        {
+          "class_id": 0,
+          "class_name": "target_paper",
+          "confidence": 0.8941836357116699,
+          "xyxy": [
+            189.30345153808594,
+            636.9588012695312,
+            630.897705078125,
+            1154.4674072265625
+          ]
+        },
+        {
+          "class_id": 1,
+          "class_name": "target_center",
+          "confidence": 0.1857803761959076,
+          "xyxy": [
+            391.7201843261719,
+            823.47900390625,
+            463.77020263671875,
+            900.5936889648438
+          ]
+        }
+      ]
+    },
+    {
+      "image": "src_35_附件_06.jpg",
+      "raw_detections": [
+        {
+          "class_id": 0,
+          "class_name": "target_paper",
+          "confidence": 0.8543604612350464,
+          "xyxy": [
+            268.2406921386719,
+            305.3950500488281,
+            619.3314819335938,
+            962.6246337890625
+          ]
+        },
+        {
+          "class_id": 1,
+          "class_name": "target_center",
+          "confidence": 0.8367729783058167,
+          "xyxy": [
+            394.38055419921875,
+            569.4189453125,
+            462.8985290527344,
+            659.5521240234375
+          ]
+        }
+      ],
+      "geometry_filtered": [
+        {
+          "class_id": 0,
+          "class_name": "target_paper",
+          "confidence": 0.8543604612350464,
+          "xyxy": [
+            268.2406921386719,
+            305.3950500488281,
+            619.3314819335938,
+            962.6246337890625
+          ]
+        },
+        {
+          "class_id": 1,
+          "class_name": "target_center",
+          "confidence": 0.8367729783058167,
+          "xyxy": [
+            394.38055419921875,
+            569.4189453125,
+            462.8985290527344,
+            659.5521240234375
+          ]
+        }
+      ]
+    }
+  ],
+  "deployment_filter": "Select the highest-confidence target_center, then the highest-confidence target_paper whose box contains that center."
+}

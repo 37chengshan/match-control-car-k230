@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+.coverage
+htmlcov/
+gateway.out.log
+gateway.err.log
+data/vision.db
+data/keyframes/

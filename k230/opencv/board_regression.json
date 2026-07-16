@@ -1,0 +1,109 @@
+{
+  "date": "2026-07-16",
+  "device": "立创开发板庐山派 K230 CanMV 开发板（Debian/OpenCV 卡）",
+  "soc": "Kendryte K230",
+  "memory": "1GB LPDDR4",
+  "python": "3.13",
+  "opencv": "4.10",
+  "sensor": "gc2093",
+  "linux_cpu": {
+    "physical_soc": "异构双 RISC-V 核；官方规格为 CPU1 1.6GHz 大核、CPU0 0.8GHz 小核",
+    "possible": "0",
+    "present": "0",
+    "online": "0",
+    "offline": "",
+    "cpuinfo": "1x thead,c908, hart 0, RV64 IMAFDCV, 32KB I/D, 256KB L2",
+    "process_affinity": "CPU 0 only",
+    "conclusion": "当前 Debian 内核只向 Linux 暴露一个逻辑 CPU；第二物理核不在 possible/present 集合，不能用 taskset、cgroup 或 Python 安全启用。CanMV mpp.pm 不属于 Debian Python API，未盲用。"
+  },
+  "opencv_runtime": {
+    "threads": 1,
+    "parallel_framework": "TBB 2022.0",
+    "opencl_compiled": true,
+    "opencl_runtime_available": false,
+    "rvv": "CPU ISA 含 V 扩展；OpenCV build info 未列出 Baseline/Dispatched RVV 优化，不能声称检测路径已用 RVV"
+  },
+  "dataset": {
+    "source": "靶子图片（仅用户自有图片）",
+    "images": 44,
+    "external_images": 0
+  },
+  "offline_detection": {
+    "detect_size": 400,
+    "input_max_size": 1920,
+    "chunk_size": 8,
+    "hits": 44,
+    "hit_rate": 1.0,
+    "average_ms": 85.16,
+    "full_detection_fps": 11.74,
+    "chunk_average_ms": [84.79, 87.26, 86.07, 73.73, 88.56, 95.98]
+  },
+  "rejected_smaller_scales": [
+    {
+      "detect_size": 320,
+      "hits": 43,
+      "images": 44,
+      "average_ms": 73.57,
+      "failed": "IMG_20260715_202504.jpg"
+    },
+    {
+      "detect_size": 360,
+      "hits": 43,
+      "images": 44,
+      "average_ms": 75.47,
+      "failed": "IMG_20260715_202504.jpg"
+    }
+  ],
+  "live_capture": {
+    "mode": "driver automatic",
+    "frame_size": [640, 480],
+    "pure_capture_fps": 30.3,
+    "pure_capture_success": "120/120",
+    "final_async_sample": {
+      "capture_fps": 30.31,
+      "detect_fps": 5.94,
+      "preview_fps": 30.33,
+      "fps_compat_alias": 30.33,
+      "capture_frame_id": 1522,
+      "detection_frame_id": 1516,
+      "preview_dropped_frames": 25,
+      "detection_dropped_frames": 1219
+    },
+    "actual_mjpeg_client": {
+      "duration_s": 5,
+      "frames": 151,
+      "fps": 30.2,
+      "bytes": 2683334,
+      "stream_size": [480, 360]
+    },
+    "configuration": {
+      "detect_size": 400,
+      "max_detect_fps": 6.0,
+      "preview_width": 480,
+      "jpeg_quality": 70,
+      "resize": "INTER_LINEAR",
+      "capture_property_writes": false
+    },
+    "isp_survived": true
+  },
+  "service": {
+    "state_at_report": "running",
+    "pid": 1959,
+    "board_http_port": 8081,
+    "local_http_forward": "127.0.0.1:18081",
+    "local_ssh_forward": "127.0.0.1:10022",
+    "endpoints": ["/stream.mjpg", "/snapshot.jpg", "/stats.json"],
+    "mjpeg_disconnect_traceback": false
+  },
+  "repeated_target_video": {
+    "frame_size": [640, 480],
+    "detect_every_1_fps": 7.5,
+    "detect_every_2_fps": 18.72,
+    "locked": true,
+    "coordinates_consistent": true
+  },
+  "roi_benchmark": {
+    "speedup_samples": [0.9, 1.05, 1.03],
+    "conclusion": "ROI alone is neutral on this K230 build; detect_every=2 provides the useful throughput gain."
+  }
+}

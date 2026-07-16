@@ -1,0 +1,12 @@
+k230/training/data/**/*.npy filter=lfs diff=lfs merge=lfs -text
+k230/training/runs/**/*.pt filter=lfs diff=lfs merge=lfs -text
+k230/training/runs/**/*.onnx filter=lfs diff=lfs merge=lfs -text
+k230/training/runs/**/*.kmodel filter=lfs diff=lfs merge=lfs -text
+k230/training/yolo11n.pt filter=lfs diff=lfs merge=lfs -text
+k230/training/data/**/*.jpg filter=lfs diff=lfs merge=lfs -text
+k230/training/data/**/*.tif filter=lfs diff=lfs merge=lfs -text
+k230/training/runs/**/*.onnx.data filter=lfs diff=lfs merge=lfs -text
+k230/yolo-model/**/*.pt filter=lfs diff=lfs merge=lfs -text
+k230/opencv/靶子图片/**/*.jpg filter=lfs diff=lfs merge=lfs -text
+k230/opencv/靶子图片/**/*.png filter=lfs diff=lfs merge=lfs -text
+k230/training/data/**/*.png filter=lfs diff=lfs merge=lfs -text

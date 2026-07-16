@@ -1,0 +1,8 @@
+path: D:/work/MATCH/control-car/vision-yolo/data/local_target_v2
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: target_paper
+  1: target_center

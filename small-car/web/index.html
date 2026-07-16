@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MSPM0G3507 小车复刻实现流程</title>
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --paper: #ffffff;
+      --ink: #17212b;
+      --muted: #5b6875;
+      --line: #d8dee6;
+      --blue: #2563eb;
+      --green: #16855f;
+      --red: #c2413a;
+      --amber: #a15c00;
+      --violet: #6d4aff;
+      --code: #eef2f7;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", Arial, sans-serif;
+      line-height: 1.62;
+    }
+
+    a {
+      color: var(--blue);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .shell {
+      display: grid;
+      grid-template-columns: 248px minmax(0, 1fr);
+      min-height: 100vh;
+    }
+
+    aside {
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      padding: 22px 18px;
+      border-right: 1px solid var(--line);
+      background: #fbfcfe;
+      overflow: auto;
+    }
+
+    aside h2 {
+      margin: 0 0 14px;
+      font-size: 16px;
+    }
+
+    aside a {
+      display: block;
+      padding: 7px 8px;
+      border-radius: 6px;
+      color: #273444;
+      font-size: 14px;
+    }
+
+    aside a:hover {
+      background: #eef4ff;
+      text-decoration: none;
+    }
+
+    main {
+      max-width: 1180px;
+      padding: 28px 32px 64px;
+    }
+
+    .hero {
+      padding: 26px 0 18px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: 34px;
+      line-height: 1.18;
+      letter-spacing: 0;
+    }
+
+    h2 {
+      margin: 38px 0 14px;
+      padding-top: 8px;
+      border-top: 1px solid var(--line);
+      font-size: 24px;
+      letter-spacing: 0;
+    }
+
+    h3 {
+      margin: 24px 0 10px;
+      font-size: 18px;
+    }
+
+    p {
+      margin: 8px 0;
+    }
+
+    ul,
+    ol {
+      margin-top: 8px;
+      padding-left: 24px;
+    }
+
+    li {
+      margin: 4px 0;
+    }
+
+    code {
+      padding: 2px 5px;
+      border-radius: 4px;
+      background: var(--code);
+      font-family: Consolas, "SFMono-Regular", monospace;
+      font-size: 0.95em;
+    }
+
+    table {
+      width: 100%;
+      margin: 12px 0 18px;
+      border-collapse: collapse;
+      background: var(--paper);
+      border: 1px solid var(--line);
+    }
+
+    th,
+    td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--line);
+      border-right: 1px solid var(--line);
+      vertical-align: top;
+      text-align: left;
+    }
+
+    th {
+      background: #eef2f7;
+      font-weight: 700;
+    }
+
+    .lead {
+      max-width: 920px;
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    .notice {
+      margin: 18px 0;
+      padding: 14px 16px;
+      border-left: 4px solid var(--blue);
+      background: var(--paper);
+      border-radius: 6px;
+    }
+
+    .warning {
+      border-left-color: var(--red);
+      background: #fff7f6;
+    }
+
+    .ok {
+      border-left-color: var(--green);
+      background: #f3fbf7;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .card {
+      padding: 15px 16px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--paper);
+    }
+
+    .card h3 {
+      margin-top: 0;
+    }
+
+    .flow {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(120px, 1fr));
+      gap: 10px;
+      margin: 16px 0;
+    }
+
+    .flow span {
+      min-height: 76px;
+      padding: 10px;
+      border: 1px solid var(--line);
+      border-top: 4px solid var(--blue);
+      border-radius: 8px;
+      background: var(--paper);
+      font-size: 14px;
+    }
+
+    .flow b {
+      display: block;
+      margin-bottom: 4px;
+      color: var(--ink);
+    }
+
+    .tag {
+      display: inline-block;
+      margin: 2px 4px 2px 0;
+      padding: 2px 7px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: #fff;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .two-col {
+      columns: 2;
+      column-gap: 34px;
+    }
+
+    .source-list li {
+      word-break: break-all;
+    }
+
+    @media (max-width: 980px) {
+      .shell {
+        display: block;
+      }
+
+      aside {
+        position: static;
+        height: auto;
+        border-right: 0;
+        border-bottom: 1px solid var(--line);
+      }
+
+      aside a {
+        display: inline-block;
+      }
+
+      main {
+        padding: 22px 18px 44px;
+      }
+
+      .grid,
+      .flow {
+        grid-template-columns: 1fr;
+      }
+
+      .two-col {
+        columns: 1;
+      }
+    }
+  </style>
+</head>
+<body>
+<div class="shell">
+  <aside>
+    <h2>小车教程目录</h2>
+    <a href="#goal">目标和分工</a>
+    <a href="#workflow">整车工作流</a>
+    <a href="#materials">材料和工具</a>
+    <a href="#power">上电安全</a>
+    <a href="#mspm0">MSPM0 基础复刻</a>
+    <a href="#car">车体底盘</a>
+    <a href="#pid">电机和循迹 PID</a>
+    <a href="#vision">K230 视觉模块</a>
+    <a href="#gimbal">DCC-100 云台</a>
+    <a href="#integration">整车联调</a>
+    <a href="#trouble">常见问题</a>
+    <a href="#files">仓库文件</a>
+  </aside>
+
+  <main>
+    <section class="hero" id="goal">
+      <h1>MSPM0G3507 小车复刻实现流程</h1>
+      <p class="lead">
+        这页按“先能亮、再能转、再能闭环、最后接视觉和云台”的顺序整理。除 K230 视觉模块外，车体、电机、灰度循迹、编码器、OLED、串口和云台都按参考教程路线复刻；视觉部分使用我们仓库里的 K230/CanMV 脚本独立调试，再通过串口把靶心偏差发给 MSPM0。
+      </p>
+      <div class="notice">
+        <b>一句话理解整车：</b>MSPM0 负责“开车和控云台”，K230 负责“看靶心并算偏差”，DCC-100 负责“让步进云台转到建议角度”，TB6612 负责“给左右两个直流电机供电”。
+      </div>
+    </section>
+
+    <section id="workflow">
+      <h2>整车工作流</h2>
+      <div class="flow" aria-label="整车信号流程">
+        <span><b>1. 灰度模块</b>读黑线位置，给 MSPM0 一个左右偏差。</span>
+        <span><b>2. 编码器</b>读车轮转速，让速度 PID 知道电机真实速度。</span>
+        <span><b>3. MSPM0</b>计算左右电机 PWM，控制小车巡线或停车。</span>
+        <span><b>4. K230</b>识别靶心，输出 <code>DX/DY/PULSE_X/PULSE_Y</code>。</span>
+        <span><b>5. DCC-100 云台</b>收到 MSPM0 脉冲，带着摄像头和激光一起转。</span>
+        <span><b>6. 日志复盘</b>K230 保存 CSV 和截图，方便测试后直接看问题。</span>
+      </div>
+
+      <h3>推荐实施顺序</h3>
+      <ol>
+        <li>先只接 MSPM0、OLED、按键、串口，确认板子能下载、能打印、能显示。</li>
+        <li>只接 TB6612 和左右电机，不接地面传感器，先让轮子低速正反转。</li>
+        <li>接编码器，确认手转轮子时计数方向正确；方向错就交换 A/B 或在软件里取反。</li>
+        <li>跑单路速度 PID，再跑左右双路速度 PID，让车能直线慢速走。</li>
+        <li>接 5 路灰度模块，先看每一路黑白变化，再开循迹 PID。</li>
+        <li>单独插线调 K230，跑 <code>aim_target_detect.py</code>，确认画面有中心模拟激光点、靶心框、实时连线和日志。</li>
+        <li>把 K230 串口接到 MSPM0，MSPM0 只解析 <code>VISION,...</code>，先不让云台动。</li>
+        <li>接 DCC-100 云台，先按键开环转，再用 K230 的 <code>PULSE_X/Y</code> 小步调整。</li>
+        <li>最后再打开激光。激光默认应有独立安全开关，调试阶段不要长亮。</li>
+      </ol>
+    </section>
+
+    <section id="materials">
+      <h2>材料和工具</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>车体控制</h3>
+          <ul>
+            <li>MSPM0G3507 LaunchPad 或同平台核心板。</li>
+            <li>TB6612 双路直流电机驱动模块。</li>
+            <li>左右 N20 减速电机，优先带编码器。</li>
+            <li>5 路或 8 路灰度传感器。</li>
+            <li>OLED 或 SPI 屏，用来显示速度、状态和错误码。</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>视觉和云台</h3>
+          <ul>
+            <li>K230 CanMV 视觉模块，TF 卡用于保存日志。</li>
+            <li>DCC-100 双路闭环步进驱动模块。</li>
+            <li>二维云台、步进电机、摄像头支架、激光笔固定件。</li>
+            <li>TTL 串口线，建议一根给 K230 调试，一根给 MSPM0 调试。</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3>电脑软件</h3>
+      <table>
+        <tr><th>软件</th><th>用途</th><th>先验收什么</th></tr>
+        <tr><td>Code Composer Studio / Theia</td><td>写 MSPM0 工程、下载程序。</td><td>能下载 LED 闪烁例程。</td></tr>
+        <tr><td>SysConfig</td><td>配置 MSPM0 引脚、定时器、串口、PWM。</td><td>生成代码后引脚名和文档一致。</td></tr>
+        <tr><td>CanMV IDE</td><td>运行 K230 脚本、看摄像头预览。</td><td>能看到实时画面，能打开串口。</td></tr>
+        <tr><td>串口助手</td><td>保存 MSPM0/K230 打印日志。</td><td>能看到 <code>VISION,...</code> 或调试文本。</td></tr>
+      </table>
+    </section>
+
+    <section id="power">
+      <h2>上电安全</h2>
+      <div class="notice warning">
+        <b>先共地，再上电。</b>MSPM0、TB6612、K230、DCC-100 之间只要有信号线互通，就必须共地。电机电源和逻辑电源可以分开，但地线要连在一起。
+      </div>
+      <ol>
+        <li>第一次上电只接逻辑电源，不接电机电源，确认 MSPM0 和 K230 不发热。</li>
+        <li>TB6612 的 VM 接电机电源，VCC 接逻辑电源，GND 和 MSPM0 共地。</li>
+        <li>DCC-100 按资料要求接电机电源，脉冲/方向/使能线接 MSPM0，先不开激光。</li>
+        <li>每次改线后先用万用表查短路，再插 USB。</li>
+        <li>电机测试从低 PWM 开始，例如 10% 到 20%，不要一上来满速。</li>
+      </ol>
+    </section>
+
+    <section id="mspm0">
+      <h2>MSPM0 基础复刻</h2>
+      <p>参考资料里的基础工程不要跳过，它们的目的不是“学会点灯”，而是把后面会用到的积木逐个验收。</p>
+      <table>
+        <tr><th>阶段</th><th>对应实验</th><th>验收标准</th><th>失败时先看</th></tr>
+        <tr><td>下载和时钟</td><td>LED、CLOCK GPIO</td><td>能下载，LED 周期稳定。</td><td>调试器、供电、工程芯片型号。</td></tr>
+        <tr><td>调试输出</td><td>Debug Block、UART</td><td>串口能打印状态。</td><td>TX/RX 是否交叉，波特率是否一致。</td></tr>
+        <tr><td>显示</td><td>OLED 或 SPI 屏</td><td>能显示速度、模式、错误码。</td><td>I2C/SPI 引脚和供电电压。</td></tr>
+        <tr><td>输入</td><td>KEY、ADC</td><td>按键能切换模式，ADC 值稳定。</td><td>上拉/下拉、电平是否反了。</td></tr>
+        <tr><td>PWM</td><td>舵机或电机 PWM</td><td>示波器或电机能看到 PWM 变化。</td><td>定时器通道和引脚复用。</td></tr>
+      </table>
+    </section>
+
+    <section id="car">
+      <h2>车体底盘</h2>
+      <h3>核心接线表</h3>
+      <table>
+        <tr><th>模块</th><th>信号</th><th>MSPM0 引脚</th><th>说明</th></tr>
+        <tr><td>TB6612</td><td>STBY</td><td>PB24</td><td>高电平使能电机驱动。</td></tr>
+        <tr><td>左电机</td><td>PWMA / AIN1 / AIN2</td><td>PA12 / PA9 / PA8</td><td>PA12 用定时器 PWM。</td></tr>
+        <tr><td>右电机</td><td>PWMB / BIN1 / BIN2</td><td>PA13 / PA7 / PB18</td><td>PA13 用定时器 PWM。</td></tr>
+        <tr><td>左编码器</td><td>A / B</td><td>PA21 / PA22</td><td>方向错时交换 A/B 或软件取反。</td></tr>
+        <tr><td>右编码器</td><td>A / B</td><td>PB19 / PB20</td><td>先单独验证计数，再闭环。</td></tr>
+        <tr><td>5 路灰度</td><td>L2 / L1 / M / R1 / R2</td><td>PA17 / PB8 / PB9 / PA24 / PA2</td><td>黑线触发电平要在代码里统一。</td></tr>
+      </table>
+
+      <h3>底盘验收顺序</h3>
+      <ol>
+        <li>把车架抬起来，让轮子悬空，先测试左右轮正反转。</li>
+        <li>如果给“前进”时一边正转一边反转，优先改电机方向线，不急着改 PID。</li>
+        <li>手转左轮，左编码器计数应该只变左轮；手转右轮同理。</li>
+        <li>放到地面前先限制最大 PWM，避免小车突然冲出去。</li>
+      </ol>
+    </section>
+
+    <section id="pid">
+      <h2>电机和循迹 PID</h2>
+      <p>PID 可以理解成“自动拧旋钮”：速度慢了就多给一点电，速度快了就少给一点电；偏离黑线就让左右轮产生速度差，把车拉回中间。</p>
+
+      <h3>速度闭环</h3>
+      <ol>
+        <li>先只调一个轮子：目标速度固定，记录当前速度和 PWM。</li>
+        <li>先只加 P，车轮能跟随目标速度但可能有一点误差。</li>
+        <li>再加少量 I，把长期误差慢慢消掉。</li>
+        <li>D 一般先关掉，等车身抖动明显时再少量尝试。</li>
+      </ol>
+
+      <h3>循迹闭环</h3>
+      <p>仓库里的 <code>line_follow.c</code> 会把 5 路或 8 路灰度值变成一个偏差：左边看到黑线就是负数，右边看到黑线就是正数。循迹 PID 用这个偏差算转向量，再通过 <code>drive_mix.c</code> 混合成左右电机目标速度。</p>
+      <table>
+        <tr><th>现象</th><th>一般原因</th><th>调整方向</th></tr>
+        <tr><td>车看见黑线但往反方向修</td><td>灰度权重方向反了，或左右电机接反。</td><td>先确认传感器从左到右顺序，再确认左右轮方向。</td></tr>
+        <tr><td>过弯冲出线</td><td>基础速度太高，转向修正不够。</td><td>先降基础速度，再加大循迹 P。</td></tr>
+        <tr><td>沿线左右摆动</td><td>P 太大或机械重心太高。</td><td>先降 P，必要时加一点 D。</td></tr>
+        <tr><td>丢线后继续乱跑</td><td>没有进入 LOST 状态。</td><td>连续丢线后停车或低速搜索。</td></tr>
+      </table>
+    </section>
+
+    <section id="vision">
+      <h2>K230 视觉模块</h2>
+      <p>K230 先单独插线测试，不要一开始就接云台。我们的脚本会在画面中心画“模拟激光点”，识别到靶心后画靶心框，并从中心点画实时连线。</p>
+
+      <h3>运行顺序</h3>
+      <ol>
+        <li>先用 CanMV IDE 打开摄像头预览，确认排线和传感器正常。</li>
+        <li>如果报 <code>Can not found sensor</code>，先检查摄像头排线；你前面已经验证过断线会导致这个错误。</li>
+        <li>运行 <code>firmware/k230/camera_probe_sensor0.py</code>，确认脚本能打开 sensor0。</li>
+        <li>运行 <code>firmware/k230/aim_target_detect.py</code>，观察中心点、靶心框、连线是否稳定。</li>
+        <li>测试结束后读 TF 卡里的 <code>/sdcard/aim_logs/...</code>，用 CSV 和截图复盘。</li>
+      </ol>
+
+      <h3>K230 串口输出</h3>
+      <table>
+        <tr><th>字段</th><th>含义</th><th>怎么判断</th></tr>
+        <tr><td><code>OK</code></td><td>是否识别到靶心。</td><td><code>0</code> 表示丢靶，MSPM0 不应复用旧坐标。</td></tr>
+        <tr><td><code>LX/LY</code></td><td>模拟激光点，默认画面中心。</td><td>后续真实激光偏了，只改 K230 偏移参数。</td></tr>
+        <tr><td><code>CX/CY</code></td><td>识别到的靶心坐标。</td><td>画面右下方数值更大。</td></tr>
+        <tr><td><code>DX/DY</code></td><td>靶心相对模拟激光点的偏差。</td><td>右正左负，下正上负。</td></tr>
+        <tr><td><code>PULSE_X/Y</code></td><td>建议云台修正脉冲。</td><td>先限幅，小步调，避免云台猛转。</td></tr>
+        <tr><td><code>EVENT</code></td><td>关键事件。</td><td><code>LOST</code>、<code>BIG_OFFSET</code>、<code>HIT_STABLE</code> 最常看。</td></tr>
+      </table>
+
+      <div class="notice ok">
+        <b>日志复盘方法：</b>把 <code>aim_logs</code> 整个目录给我，我优先看 <code>vision_log.csv</code> 的 <code>dx/dy/line_len/conf/event</code> 变化，再对照 <code>snapshots</code> 判断是阈值、光照、距离、角度还是误识别。
+      </div>
+    </section>
+
+    <section id="gimbal">
+      <h2>DCC-100 云台</h2>
+      <p>云台阶段的重点是“先小步安全转动，再接视觉建议值”。摄像头、激光和云台刚性绑在一起，所以 K230 算出来的偏差最终会变成云台的 X/Y 修正脉冲。</p>
+      <table>
+        <tr><th>信号</th><th>MSPM0 引脚</th><th>作用</th></tr>
+        <tr><td>PUL2</td><td>PA12</td><td>步进脉冲，脉冲数决定转多少。</td></tr>
+        <tr><td>DIR2</td><td>PA13</td><td>方向。</td></tr>
+        <tr><td>DCY2</td><td>PA14</td><td>占空或驱动相关控制，按 DCC-100 资料配置。</td></tr>
+        <tr><td>SLP2</td><td>PA15</td><td>休眠/使能相关。</td></tr>
+        <tr><td>RST2</td><td>PA16</td><td>复位。</td></tr>
+        <tr><td>LASER</td><td>PA17</td><td>激光安全控制，调试阶段默认关闭。</td></tr>
+      </table>
+      <ol>
+        <li>先用按键控制云台左右上下小步转，确认方向。</li>
+        <li>再让 MSPM0 读取 K230 的 <code>PULSE_X/Y</code>，只打印，不转动。</li>
+        <li>确认方向正确后，把单次最大脉冲限制在很小，例如 1 到 3。</li>
+        <li>等云台不乱跳后，再逐步提高响应速度。</li>
+      </ol>
+    </section>
+
+    <section id="integration">
+      <h2>整车联调</h2>
+      <h3>状态机建议</h3>
+      <table>
+        <tr><th>状态</th><th>小车动作</th><th>视觉/云台动作</th><th>退出条件</th></tr>
+        <tr><td>BOOT</td><td>自检，不转电机。</td><td>K230 可独立启动。</td><td>按键确认或自检完成。</td></tr>
+        <tr><td>LINE_FOLLOW</td><td>循迹前进。</td><td>只记录视觉，不控制云台。</td><td>到达靶区或按键切换。</td></tr>
+        <tr><td>AIM_PREPARE</td><td>停车。</td><td>等待 K230 稳定识别。</td><td>连续识别到靶心。</td></tr>
+        <tr><td>AIM_TRACK</td><td>保持停车。</td><td>云台按 <code>PULSE_X/Y</code> 小步修正。</td><td><code>HIT_STABLE</code> 连续出现。</td></tr>
+        <tr><td>ERROR</td><td>停车。</td><td>关闭激光，只打印错误。</td><td>人工复位。</td></tr>
+      </table>
+
+      <h3>联调验收表</h3>
+      <div class="two-col">
+        <ul>
+          <li>MSPM0 能稳定下载程序。</li>
+          <li>OLED 显示当前状态和错误码。</li>
+          <li>左右轮开环方向一致。</li>
+          <li>左右编码器计数方向正确。</li>
+          <li>速度 PID 能让车低速直走。</li>
+          <li>灰度模块每一路黑白变化明确。</li>
+          <li>循迹能低速跑完整路径。</li>
+          <li>K230 画面中心点固定在画面中心。</li>
+          <li>K230 靶心框不乱跳。</li>
+          <li>遮挡靶纸时输出 <code>OK=0,ERR=LOST</code>。</li>
+          <li>MSPM0 能解析 <code>VISION,...</code>。</li>
+          <li>云台开环方向和视觉建议方向一致。</li>
+          <li>激光默认关闭，只有最终测试短时打开。</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="trouble">
+      <h2>常见问题</h2>
+      <table>
+        <tr><th>问题</th><th>优先排查</th><th>处理办法</th></tr>
+        <tr><td>K230 找不到摄像头</td><td>排线、sensor 编号、CanMV 预览是否占用。</td><td>重新插线，先跑 <code>camera_probe_sensor0.py</code>。</td></tr>
+        <tr><td>靶心框乱跳</td><td>红色阈值、背景干扰、曝光、目标太小。</td><td>看截图和 CSV，先收紧搜索范围和最小红点数量。</td></tr>
+        <tr><td>串口乱码</td><td>波特率、GND、TX/RX。</td><td>统一 115200，TX 接 RX，RX 接 TX，共地。</td></tr>
+        <tr><td>车一启动就冲</td><td>PWM 上限太高，方向或 PID 符号错。</td><td>架空车轮，限幅 20%，确认方向后再落地。</td></tr>
+        <tr><td>循迹丢线后乱跑</td><td>没有处理 LOST。</td><td>连续丢线立即停车或低速搜索。</td></tr>
+        <tr><td>云台越修越偏</td><td>方向映射反了。</td><td>先只打印 <code>PULSE_X/Y</code>，确认正负后再输出脉冲。</td></tr>
+      </table>
+    </section>
+
+    <section id="files">
+      <h2>仓库文件</h2>
+      <table>
+        <tr><th>文件</th><th>用途</th></tr>
+        <tr><td><code>firmware/mspm0/src/control/pid.c</code></td><td>通用 PID，速度和循迹都可以复用。</td></tr>
+        <tr><td><code>firmware/mspm0/src/control/line_follow.c</code></td><td>把灰度传感器值换成循迹偏差。</td></tr>
+        <tr><td><code>firmware/mspm0/src/control/drive_mix.c</code></td><td>把基础速度和转向量换成左右轮目标速度。</td></tr>
+        <tr><td><code>firmware/mspm0/src/protocol/vision_protocol.c</code></td><td>解析 K230 发来的 <code>VISION,...</code> 串口行。</td></tr>
+        <tr><td><code>firmware/k230/aim_target_detect.py</code></td><td>K230 主测试脚本，显示中心点、靶心框和实时连线，保存日志。</td></tr>
+        <tr><td><code>firmware/k230/tools/analyze_aim_logs.py</code></td><td>电脑端复盘 K230 CSV 日志。</td></tr>
+        <tr><td><code>web/target.html</code></td><td>靶纸辅助页面。</td></tr>
+      </table>
+
+      <h3>参考来源</h3>
+      <ul class="source-list">
+        <li><a href="https://www.bilibili.com/video/BV1gv39zEEeA/">B站：电赛教程，速成控制题，器件清单介绍，材料清单，器材清单</a></li>
+        <li><a href="https://xbhdcc.top/2025/10/11/%e5%ad%a6%e4%b8%8d%e4%bc%9a%e7%94%b5%e7%a3%81%e5%9c%bab%e7%ab%99%e8%b5%84%e6%96%99%e6%b1%87%e6%80%bb/">学不会电磁场 B站资料汇总</a></li>
+        <li><code>D:/work/参考文件-已实现案例/2026_04_地猛星电赛控制题配套资料/</code></li>
+        <li><code>D:/work/参考文件-已实现案例/DCC-100双路步进电机驱动模块资料(2)/</code></li>
+        <li><code>D:/work/参考文件-已实现案例/2025_10_k230运行yolov12/</code></li>
+      </ul>
+      <p>
+        <span class="tag">MSPM0G3507</span>
+        <span class="tag">TB6612</span>
+        <span class="tag">K230 CanMV</span>
+        <span class="tag">DCC-100</span>
+        <span class="tag">PID</span>
+        <span class="tag">电赛控制题</span>
+      </p>
+    </section>
+  </main>
+</div>
+</body>
+</html>
